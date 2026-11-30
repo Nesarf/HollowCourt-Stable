@@ -32,9 +32,9 @@
   <Package
       Name="空庭 Hollow Court"
       Manufacturer="S.M.Y.T."
-      Version="1.0.51542"
+      Version="1.0.51543"
       UpgradeCode="7C4E1B62-5A3D-4F18-9E77-2B6D4A0C51E3"
-      ProductCode="147D1D43-E215-4AB2-9624-7C1073096082"
+      ProductCode="5EC8F09D-FCCE-4776-9AF7-773EB10FF9F7"
       Scope="perUser"
       Compressed="yes">
 
@@ -45,6 +45,14 @@
          successfully" and "the new code is on the machine" are two different facts, and the second is the one
          the fourth consequence of this rule exists for: bump Version and ProductCode together, even for a
          rebuild of the same round. -->
+
+    <!-- **2026-12-01, the round that went to 51543.** Version to 1.0.51543 and ProductCode to the GUID beside it,
+         together. Three of the four changes are in what the model is handed rather than in anything Windows
+         touches: a character budget in place of a fixed turn count, tool rows dropped on the way back out of the
+         transcript, and a voice section with four registers instead of one. The fourth takes the measurement
+         tables out of the character cards. **The guard below is what caught this file**, and it caught it at the
+         cheap end: the Windows build reached `Built build\windows\x64\runner\Release\hollow_court.exe` and then
+         stopped at the installer, so the 139 s of compilation was spent but not one MSI byte was written. -->
 
     <!-- **2026-11-28, the round that went to 51542.** Version to 1.0.51542 and ProductCode to the GUID beside it,
          together. This is the first Windows binary to carry the conversation work: the reply renderer, the icon

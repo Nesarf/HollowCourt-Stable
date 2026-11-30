@@ -75,13 +75,27 @@ void main() {
         const ChatMessage.system('她是伊丽莎白'),
         for (var n = 1; n <= 20; n++) ...<ChatMessage>[user(n), her(n)],
       ];
-      final kept = ChatClient.trimHistory(history, keepTurns: 3);
+      // **A budget of one character, so that only the floor can be sent.** `keepTurns` used to be a ceiling and is
+      // now a floor; passing a budget this small is how a test asks for the floor alone and nothing above it.
+      final kept = ChatClient.trimHistory(history, keepTurns: 3, maxCharacters: 1);
       // One system prompt, one notice, then three whole exchanges.
       expect(kept, hasLength(1 + 1 + 6));
       expect(kept[0].text, '她是伊丽莎白');
       expect(kept[1].text, contains('更早'));
       expect(kept[2].text, '问 18');
       expect(kept.last.text, '答 20');
+    });
+
+    test('**the budget lets more of a short conversation through than the floor asks for**', () {
+      // The reason the ceiling exists: eight turns of「嗯」weigh almost nothing, and sending eight of them while
+      // dropping the eight before them is a limit the reader meets as forgetfulness rather than as a setting.
+      final history = <ChatMessage>[
+        const ChatMessage.system('她是伊丽莎白'),
+        for (var n = 1; n <= 20; n++) ...<ChatMessage>[user(n), her(n)],
+      ];
+      final kept = ChatClient.trimHistory(history, keepTurns: 3);
+      expect(kept, hasLength(41));
+      expect(kept, isNot(contains(predicate<ChatMessage>((m) => m.text.contains('更早')))));
     });
 
     test('**an exchange is kept or dropped whole, never cut inside a tool round**', () {
@@ -100,7 +114,7 @@ void main() {
         const ChatMessage.user('再来'),
         const ChatMessage.assistant('好'),
       ];
-      final kept = ChatClient.trimHistory(history, keepTurns: 1);
+      final kept = ChatClient.trimHistory(history, keepTurns: 1, maxCharacters: 1);
       // The last exchange only: the user turn and the reply. The tool round above it went with its exchange.
       expect(kept.map((m) => m.role), <ChatRole>[ChatRole.system, ChatRole.system, ChatRole.user, ChatRole.assistant]);
       expect(kept.last.text, '好');

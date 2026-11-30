@@ -136,31 +136,58 @@ class ChatClient {
 
   /// **The part of a transcript the next request carries.**
   ///
-  /// A conversation is persisted and grows without limit, and every turn re-sends all of it: the prompt, every reply,
-  /// and whatever the tools read. `read_recipes` alone can return thirty recipes with every line of every one, and
-  /// that answer then rides along on every request after it. The cost is not the size of one reply; it is the size of
-  /// the archive multiplied by the number of turns, and it is paid again on each one.
+  /// **Two limits rather than one: a floor of recent turns and a ceiling on how much they weigh.**
+  ///
+  /// The first version counted turns alone -- `keepTurns`, eight -- and eight is a number nobody measured. Eight
+  /// exchanges of 「嗯」 and 「说说看」 are a few hundred characters; one exchange that called `read_recipes` and got
+  /// thirty recipes back is tens of thousands. A turn count cannot tell those apart, so the same setting was either
+  /// wasteful or far too small depending on what the reader happened to ask, and the failure it produced read as
+  /// forgetfulness rather than as a limit.
+  ///
+  /// So the floor stays and a ceiling joins it. The newest [keepTurns] exchanges are always sent, whatever they
+  /// weigh; from there the transcript grows backwards while it still fits in [maxCharacters]. A turn that no longer
+  /// fits ends the walk. It is not halved, because half a tool exchange is a request the provider rejects.
   ///
   /// **What is trimmed is the request, not the conversation.** The screen keeps every turn and the store keeps every
-  /// turn; this only decides what the model is asked to read. The cut is made at a `user` message and never inside a
-  /// tool round, because a `tool_calls` message whose `tool` answers were dropped is a request the provider rejects
-  /// outright -- so exchanges are kept or dropped whole.
-  static List<ChatMessage> trimHistory(List<ChatMessage> history, {int keepTurns = 8}) {
+  /// turn; this only decides what the model is asked to read.
+  static List<ChatMessage> trimHistory(
+    List<ChatMessage> history, {
+    int keepTurns = 8,
+    int maxCharacters = 24000,
+  }) {
     final system = <ChatMessage>[for (final message in history) if (message.role == ChatRole.system) message];
     final rest = <ChatMessage>[for (final message in history) if (message.role != ChatRole.system) message];
     if (rest.isEmpty) return system;
 
-    var turns = 0;
-    var cut = 0;
-    for (var i = rest.length - 1; i >= 0; i--) {
-      if (rest[i].role == ChatRole.user) {
-        turns++;
-        if (turns == keepTurns) {
-          cut = i;
-          break;
-        }
-      }
+    // **The only places a cut may land.** A cut inside a tool round would separate a `tool_calls` message from the
+    // `tool` answers it is waiting for, which the provider rejects outright -- so whole exchanges are kept or
+    // dropped, never split.
+    final boundaries = <int>[
+      for (var i = 0; i < rest.length; i++)
+        if (rest[i].role == ChatRole.user) i,
+    ];
+    if (boundaries.isEmpty) return <ChatMessage>[...system, ...rest];
+
+    // ① the floor: the newest `keepTurns` exchanges, sent whatever they weigh.
+    final floorIndex = boundaries.length <= keepTurns ? 0 : boundaries.length - keepTurns;
+    var cut = boundaries[floorIndex];
+    var weight = 0;
+    for (var i = cut; i < rest.length; i++) {
+      weight += rest[i].text.length;
     }
+
+    // ② the ceiling: walk further back while it still fits.
+    for (var b = floorIndex - 1; b >= 0; b--) {
+      final earlier = boundaries[b];
+      var added = 0;
+      for (var i = earlier; i < cut; i++) {
+        added += rest[i].text.length;
+      }
+      if (weight + added > maxCharacters) break;
+      weight += added;
+      cut = earlier;
+    }
+
     final kept = rest.sublist(cut);
     if (cut == 0) return <ChatMessage>[...system, ...kept];
 

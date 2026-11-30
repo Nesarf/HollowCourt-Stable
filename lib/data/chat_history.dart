@@ -42,6 +42,12 @@ class ChatHistoryStore {
       final role = '${item['role'] ?? ''}';
       final text = '${item['text'] ?? ''}';
       if (text.isEmpty) continue;
+      // **`tool` rows are dropped on the way back in.** They used to be restored as `ChatMessage.system`, which
+      // made the next turn read yesterday's `read_recipes` answer as something the machine had told her rather
+      // than as something she had asked for -- a fabricated instruction, and the one kind of history that is
+      // worse than no history. The transcript keeps what was *said*; what she *read* is not part of that, and a
+      // tool she still needs she can call again.
+      if (role == 'tool') continue;
       messages.add(switch (role) {
         'user' => ChatMessage.user(text),
         'assistant' => ChatMessage.assistant(text),
