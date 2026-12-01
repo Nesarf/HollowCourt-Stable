@@ -5,6 +5,35 @@ went wrong last time — lives in `docs/CHANGELOG.md`, which is an internal docu
 
 ---
 
+## 1.0.0.51544 — A second voice, and the world behind it
+
+**2026-12-02**
+
+### You can choose who answers
+
+**The settings now ask who you are talking to.** Two people: 伊丽莎白, and 蕾蒂帕洛音兹 (call her 蕾蒂). The title on the conversation page changes with the choice; everything else — the transcript, the tools, the character budget — is shared, so switching mid-conversation costs you the voice and nothing else.
+
+**They are not the same person wearing two names.** One is the 45th head of a house that has stood for fourteen hundred years, and she has a temper she uses as furniture. The other is three years old, runs a restaurant at the foot of an enormous tree because children would not leave her alone, and answers most things by looking at them for a moment first. Their instructions were written separately, on purpose.
+
+### 蕾蒂 brought a world with it
+
+**Ethincommndaahthinn** — 艾薪康门达辛 — is magic and steam: steam long since refined, electricity just about to break through. Its power ladder is measured in 阶, one step per evolution, so a natural environment's number is simply how many times it has evolved. The highest individual on record is 449,831,405; the oldest living natural thing is 3029, and its age is counted in 涧 (10³⁶).
+
+If you ask her about any of this, she can answer, because she reads the world the way you would read a library. **What she will not do is volunteer it.** The numbers are there so she does not have to invent them, not so she can show them off.
+
+### Fixed
+
+- **`export` is not `import`.** A shared constant moved to its own file and re-exported resolved every existing import and still left the name undefined in the file that used it.
+- **The settings page rebuilt its saved object instead of copying it**, so any field it did not carry was silently reset on the next save — which would have held the new choice until somebody edited the endpoint.
+- **The Windows installer needed a new ProductCode**, not just a new version number. With the old one, installing over the previous build is a repair, and a repair only replaces a file whose version is higher — the new instructions would never have arrived.
+
+### What this build does not claim
+
+- **Nobody has switched personas on a real device.** The test suite passes (1522 passing, 1 skipped) and the analysis is clean, but the screen has not been touched by a hand.
+- **Nobody has listened to her answer with a real key.** How a character sounds is not something a test can assert.
+
+---
+
 ## 1.0.0.3939 — A fourth world, and a screen that reads
 
 **2026-09-30**
