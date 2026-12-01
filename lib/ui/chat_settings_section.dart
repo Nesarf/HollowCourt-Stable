@@ -27,6 +27,13 @@ class _ChatSettingsSectionState extends ConsumerState<ChatSettingsSection> {
   bool _loaded = false;
   bool _saved = false;
 
+  /// **Who answers, held here because [_save] rebuilds the whole settings object.**
+  ///
+  /// `ChatSettings(...)` is a fresh construction rather than a `copyWith`, so a field this page does not carry is a
+  /// field the next save resets. Adding the persona to the model without adding it here would have made it survive
+  /// exactly until somebody changed the endpoint.
+  ChatPersona _persona = ChatPersona.elizabeth;
+
   /// Whether a key is already on disk. **The key itself is never put back into the field**: a credential redrawn on
   /// screen every time the page opens is a credential in every screenshot, and the field's job is to say whether one
   /// exists rather than to show it.
@@ -47,6 +54,7 @@ class _ChatSettingsSectionState extends ConsumerState<ChatSettingsSection> {
     _loaded = true;
     _baseUrl.text = settings.baseUrl;
     _model.text = settings.model;
+    _persona = settings.persona;
     // Deliberately not `_key.text = settings.apiKey`. See [_keyStored].
     _keyStored = settings.apiKey.trim().isNotEmpty;
   }
@@ -56,6 +64,7 @@ class _ChatSettingsSectionState extends ConsumerState<ChatSettingsSection> {
     await ref.read(chatSettingsProvider.notifier).save(ChatSettings(
           baseUrl: _baseUrl.text.trim(),
           model: _model.text.trim(),
+          persona: _persona,
           // Empty means "keep what is stored" -- see `ChatKeyStore.write`, which carries the sealed field across.
           apiKey: typed,
         ));
@@ -85,6 +94,28 @@ class _ChatSettingsSectionState extends ConsumerState<ChatSettingsSection> {
             DualCopyText(Copy.chatSettingsNote, style: HollowType.caption),
             const SizedBox(height: 4),
             DualCopyText(Copy.chatSettingsKeep, style: HollowType.caption),
+            const SizedBox(height: 10),
+            // **The two names sit above the three fields, not below them.** The endpoint, the model and the key are
+            // the same for both characters, so the choice that changes what answers belongs first: a reader who came
+            // here to switch who they are talking to should not have to scroll past a credential to find it.
+            DualCopyText(Copy.chatPersona, style: HollowType.caption),
+            const SizedBox(height: 4),
+            Wrap(
+              spacing: 8,
+              runSpacing: 4,
+              children: [
+                for (final persona in ChatPersona.values)
+                  ChoiceChip(
+                    key: ValueKey('chat-persona-${persona.id}'),
+                    label: DualCopyText(
+                      persona == ChatPersona.elizabeth ? Copy.chatTitle : Copy.chatTitleRedi,
+                      style: HollowType.body,
+                    ),
+                    selected: _persona == persona,
+                    onSelected: (_) => setState(() => _persona = persona),
+                  ),
+              ],
+            ),
             const SizedBox(height: 10),
             TextField(
               key: const ValueKey('chat-base-url'),

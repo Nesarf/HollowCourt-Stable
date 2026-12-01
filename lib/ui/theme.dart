@@ -2665,6 +2665,18 @@ abstract final class Copy {
   static const chatTitle = CopyLine.withLanguages(
     Translated.authored('伊丽莎白'), Translated.authored('Elizabeth'),
     also: {'ja': 'エリザベス', 'zh-HK': '伊麗莎白', 'zh-TW': '伊麗莎白'});
+
+  /// **The second character's name.** Also not translated, for the same reason: the kana is how the name is
+  /// written, not a different name. `Copy.chatTitle` above stays as it is because it names the *chat* page in the
+  /// adapter list, which is one thing; this one is who is currently answering in it, which is another.
+  static const chatTitleRedi = CopyLine.withLanguages(
+    Translated.authored('蕾蒂帕洛音兹'), Translated.authored('Redipaloynz'),
+    also: {'ja': 'レディパロインズ', 'zh-HK': '蕾蒂帕洛音茲', 'zh-TW': '蕾蒂帕洛音茲'});
+
+  /// The label over the two names in the settings.
+  static const chatPersona = CopyLine.withLanguages(
+    Translated.authored('和谁说话'), Translated.authored('Who answers'),
+    also: {'ja': '誰と話すか', 'zh-HK': '同邊個講嘢', 'zh-TW': '和誰說話'});
   static const chatPlaceholder = CopyLine.withLanguages(
     Translated.authored('说点什么…'), Translated.authored('Say something...'),
     also: {'ja': '何か言って…', 'zh-HK': '講啲嘢…', 'zh-TW': '說點什麼…'});

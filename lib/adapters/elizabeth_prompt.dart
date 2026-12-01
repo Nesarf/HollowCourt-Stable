@@ -10,20 +10,14 @@
 /// names, it is a different character with a different house and a different temper.
 ///
 /// Kept as one constant, written to be read back and argued with.
-/// **The icon names a reply may use, written once.**
-///
-/// The table that turns one into a glyph lives in `lib/ui/chat_icons.dart`, which is the UI layer and is not imported
-/// here -- this file has no Flutter dependency and should not grow one. So the names are stated here, the glyphs are
-/// stated there, and a test fails if the two ever disagree. A prompt offering `:kitchen:` while the table has never
-/// heard of it is a name that prints its own punctuation instead of an icon, with nothing anywhere to say why.
-const List<String> replyIconNames = <String>[
-  'wine', 'cocktail', 'bottle', 'beer', 'coffee', 'cup', 'glass', 'night',
-  'water', 'ice', 'fire', 'leaf', 'grain', 'food', 'kitchen', 'cake',
-  'money', 'paid', 'receipt', 'up', 'down', 'chart', 'bars', 'pie', 'insight',
-  'scale', 'timer', 'clock', 'heat', 'bolt',
-  'heart', 'star', 'done', 'warn', 'info', 'idea',
-  'barcode', 'photo', 'book', 'science',
-];
+library;
+
+// **An `export` is not an `import`.** Re-exporting the names makes them visible to every caller that imports *this*
+// file; it does not put them in scope here, and the prompt below interpolates them. Both lines are needed.
+import 'reply_icon_names.dart';
+/// The icon names moved to `reply_icon_names.dart` when the second character arrived -- the list describes what the
+/// interface can draw, not who is speaking. Re-exported so every import that already names this file keeps working.
+export 'reply_icon_names.dart';
 
 /// **Her instructions, with today's date in front of them.**
 ///

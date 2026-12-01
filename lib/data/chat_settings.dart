@@ -4,17 +4,41 @@ import 'dart:typed_data';
 
 import 'package:cryptography/cryptography.dart';
 
+/// **Who the conversation is with.**
+///
+/// Stored as its [id] string rather than as the enum's index, because an index is a number that changes meaning the
+/// day somebody reorders the enum -- and a saved conversation silently turning into a different character is the kind
+/// of wrong nobody reports as a bug, they just think the character is badly written.
+enum ChatPersona {
+  elizabeth('elizabeth'),
+  redi('redi');
+
+  const ChatPersona(this.id);
+
+  final String id;
+
+  /// Unknown or absent reads as [elizabeth], which is what every settings file written before this enum existed means.
+  static ChatPersona fromId(Object? id) =>
+      values.firstWhere((persona) => persona.id == id, orElse: () => elizabeth);
+}
+
 /// **What the reader told the application about the model it may talk to.**
 ///
 /// The address and the model name are ordinary settings. The key is not: it is a credential, and it is kept encrypted
 /// beside them rather than in the same file -- see [ChatKeyStore] for what that encryption does and does not buy.
 class ChatSettings {
-  const ChatSettings({this.baseUrl = '', this.model = '', this.apiKey = ''});
+  const ChatSettings({
+    this.baseUrl = '',
+    this.model = '',
+    this.apiKey = '',
+    this.persona = ChatPersona.elizabeth,
+  });
 
   factory ChatSettings.fromJson(Map<String, Object?> json) => ChatSettings(
         baseUrl: '${json['baseUrl'] ?? ''}',
         model: '${json['model'] ?? ''}',
         apiKey: '${json['apiKey'] ?? ''}',
+        persona: ChatPersona.fromId(json['persona']),
       );
 
   /// Empty means "not configured", which is the state this ships in.
@@ -22,18 +46,29 @@ class ChatSettings {
   final String model;
   final String apiKey;
 
+  /// Who answers. Two characters share one endpoint, one key and one transcript budget; only the person changes.
+  final ChatPersona persona;
+
   bool get isConfigured => baseUrl.trim().isNotEmpty && model.trim().isNotEmpty && apiKey.trim().isNotEmpty;
 
-  ChatSettings copyWith({String? baseUrl, String? model, String? apiKey}) => ChatSettings(
+  ChatSettings copyWith({
+    String? baseUrl,
+    String? model,
+    String? apiKey,
+    ChatPersona? persona,
+  }) =>
+      ChatSettings(
         baseUrl: baseUrl ?? this.baseUrl,
         model: model ?? this.model,
         apiKey: apiKey ?? this.apiKey,
+        persona: persona ?? this.persona,
       );
 
   Map<String, Object?> toJson() => <String, Object?>{
         'baseUrl': baseUrl,
         'model': model,
         'apiKey': apiKey,
+        'persona': persona.id,
       };
 }
 
@@ -76,6 +111,7 @@ class ChatKeyStore {
     final plain = ChatSettings(
       baseUrl: '${json['baseUrl'] ?? ''}',
       model: '${json['model'] ?? ''}',
+      persona: ChatPersona.fromId(json['persona']),
     );
     if (sealed is! Map<String, Object?>) return plain;
     final apiKey = await _open(sealed);
@@ -102,6 +138,7 @@ class ChatKeyStore {
     final json = <String, Object?>{
       'baseUrl': settings.baseUrl,
       'model': settings.model,
+      'persona': settings.persona.id,
       'key': ?sealed,
     };
     await _settingsFileHandle.writeAsString(const JsonEncoder.withIndent('  ').convert(json), flush: true);

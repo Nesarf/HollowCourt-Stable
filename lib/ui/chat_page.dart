@@ -8,6 +8,7 @@ import '../adapters/cellar_tools.dart';
 import '../adapters/proposed_writes.dart';
 import '../adapters/chat_client.dart';
 import '../adapters/elizabeth_prompt.dart';
+import '../adapters/redipaloynz_prompt.dart';
 import '../adapters/web_search.dart';
 import '../data/chat_actions.dart';
 import '../data/image_compress.dart';
@@ -215,7 +216,13 @@ class _ChatPageState extends ConsumerState<ChatPage> {
     // a tool round, so no `tool_calls` message is ever left without its answers.
     final history = <ChatMessage>[
       ...ChatClient.trimHistory(<ChatMessage>[
-        ChatMessage.system(elizabethSystemPromptOn(DateTime.now())),
+        // **Who answers is a setting, not a constant.** Both sheets carry today's date and neither knows about the
+        // other; the transcript, the tool box and the budget are shared, so switching mid-conversation costs nothing
+        // but the voice -- which is exactly what a reader changing the setting is asking for.
+        ChatMessage.system(switch (settings.persona) {
+          ChatPersona.elizabeth => elizabethSystemPromptOn(DateTime.now()),
+          ChatPersona.redi => redipaloynzSystemPromptOn(DateTime.now()),
+        }),
         ..._messages,
       ]),
     ];
@@ -403,9 +410,16 @@ class _ChatPageState extends ConsumerState<ChatPage> {
     final trouble = _troubleLine();
     final brokenChart = ref.copy(Copy.chatChartBroken);
     final photoNote = ref.copy(Copy.chatPhoto);
+    // **The title follows the setting, read without waiting for it.** `valueOrNull` is safe here because the name is
+    // presentation: before the settings file has been read the page is still drawing its first frame, and the default
+    // is the character that file would have named anyway.
+    final persona = ref.watch(chatSettingsProvider).asData?.value.persona ?? ChatPersona.elizabeth;
     return Scaffold(
       appBar: AppBar(
-        title: DualCopyText(Copy.chatTitle, style: HollowType.title),
+        title: DualCopyText(
+          persona == ChatPersona.elizabeth ? Copy.chatTitle : Copy.chatTitleRedi,
+          style: HollowType.title,
+        ),
         actions: <Widget>[
           IconButton(
             key: const ValueKey('chat-new'),
