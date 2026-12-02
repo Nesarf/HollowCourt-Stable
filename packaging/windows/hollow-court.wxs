@@ -32,9 +32,9 @@
   <Package
       Name="空庭 Hollow Court"
       Manufacturer="S.M.Y.T."
-      Version="1.0.51544"
+      Version="1.0.51545"
       UpgradeCode="7C4E1B62-5A3D-4F18-9E77-2B6D4A0C51E3"
-      ProductCode="D5A33F69-BBEE-4671-82D4-0469BAF9AAAC"
+      ProductCode="8E536480-5D9D-4972-B74A-6EF0AEE2A495"
       Scope="perUser"
       Compressed="yes">
 
@@ -45,6 +45,18 @@
          successfully" and "the new code is on the machine" are two different facts, and the second is the one
          the fourth consequence of this rule exists for: bump Version and ProductCode together, even for a
          rebuild of the same round. -->
+
+    <!-- **2026-12-02, the round that went to 51545.** Version to 1.0.51545 and ProductCode to the GUID beside it,
+         together, for the fourth round in a row. 51544 added a second persona; this one gives her a voice of her
+         own in eight of the interface's sentences: the empty cellar, the first-bottle hint, the price warnings,
+         the pairing errors, and four more of the same kind. Everything else still reads plainly, which
+         `CopyLine.textFor` does by design rather than by accident. **The interesting part of this round is in the
+         tests, not the installer**: a guard in `voice_repetition_test` asserted that every voice covers the same
+         number of lines, which was true while three of them existed and stopped being true the moment a fourth
+         arrived. It failed with the real counts in its own message, 156 against 8, so it now compares the three
+         complete registers against each other and measures hers separately. **An XML comment cannot contain a
+         double hyphen**, and writing one here cost a whole Windows build: `check_pub_config.py` names the line
+         numbers and WiX would have rejected the file with WIX0104. -->
 
     <!-- **2026-12-01, the round that went to 51543.** Version to 1.0.51543 and ProductCode to the GUID beside it,
          together. Three of the four changes are in what the model is handed rather than in anything Windows

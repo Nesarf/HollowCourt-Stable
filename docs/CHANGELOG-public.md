@@ -5,6 +5,25 @@ went wrong last time — lives in `docs/CHANGELOG.md`, which is an internal docu
 
 ---
 
+## 1.0.0.51545 — A voice for 蕾蒂, and what a voice is
+
+**2026-12-02**
+
+### You can hear her now
+
+**The Voice menu has a fourth entry: 蕾蒂帕洛音兹.** Choosing her changes the words the application speaks to you — the empty cellar, the first-bottle hint, the price warnings, the pairing errors — from plain copy into her own sentences. It changes nothing about what the application does.
+
+**Only eight lines carry her words so far, and the rest fall back to plain copy.** A voice is authorship, not translation: 伊丽莎白's covers a hundred and fifty-six lines because somebody wrote all of them, and 蕾蒂's covers the places where a reader stops to read a sentence rather than glance at a label. Nothing breaks where hers is absent — you get a normal Chinese sentence, just without her cadence.
+
+**The two of them were written to sound different, and the difference is in the sentence shape.** 伊丽莎白 speaks in long turns, calls herself 本小姐, and puts a barb in nearly every line. 蕾蒂 says one short thing about something concrete and stops. If you switch between them on the same screen, that is what you should notice first.
+
+### Fixed
+
+- **A test asserted that every voice covers the same number of lines.** That was true while three complete voices existed and stopped being true the moment a fourth arrived. It now compares the three complete voices against each other and measures hers on its own — non-empty, and strictly smaller — so the day she is finished, the failure itself says the expectation should be deleted.
+- **The changelog template heading carried a tick glyph.** It is plain text now.
+
+---
+
 ## 1.0.0.51544 — A second voice, and the world behind it
 
 **2026-12-02**

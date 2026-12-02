@@ -1011,6 +1011,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '哼，这里空空如也呢。',
       Voice.heiressJa: 'ふん、ここはまだ空っぽよ。',
+      Voice.redi: '空着。一瓶都还没有。',
     
       Voice.minister:
           'The position at present is that nothing has been recorded here.',},
@@ -1024,6 +1025,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '……才、才不是催你。只是记下第一瓶的话，配方就知道该怎么伺候你了。',
       Voice.heiressJa: '……べ、別に急かしてるわけじゃないわ。ただ最初の一本を記録すれば、レシピが何をできるか分かるのよ。',
+      Voice.redi: '先记一瓶吧。这样我才知道，该给你留什么。',
     
       Voice.minister:
           'It would be a service to record the first bottle; the recipes are then in a position to establish what they may do for you.',},
@@ -1124,6 +1126,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '哼，价钱？你都没告诉过本小姐，怎么记。……又不是替你猜。',
         Voice.heiressJa: '値段？……まだ伺っておりませんもの。わたくし、当てずっぽうは申しませんことよ。',
+        Voice.redi: '价钱还没记过。你不说，我也不问。',
         Voice.minister:
             'No figure has been supplied, and it would not be appropriate to conjecture one.',
       },);
@@ -1156,6 +1159,7 @@ abstract final class Copy {
     Translated.authored('价格要是一个正数，而且这个币种能表示出来。'),
     Translated.authored('The price has to be a positive amount this currency can hold.'), also: {'ja': '価格は正の数で、その通貨で表せる必要があります。', 'zh-HK': '價格要是一個正數，而且這個幣種能表示出來。', 'zh-TW': '價格要是一個正數，而且這個幣種能表示出來。'},
     voices: {
+      Voice.redi: '价钱要写正数。这个币种也得装得下。含糊的，我不收。',
       Voice.heiress: '价格得是正数，而且这个币种得表示得出来。含糊的数，本小姐不收。',
       Voice.heiressJa: '価格は正の数であること、そしてその通貨で表せること。曖昧な数は、わたくし受け取りませんわ。',
     
@@ -1174,6 +1178,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '还没有一瓶记过价格——所以这个数还算不出来。先记一瓶，它自然就有了。',
       Voice.heiressJa: '価格を記録した瓶がまだ一本もありませんの——だからこの数字はまだ出せませんわ。一本記録すれば、自然と出てまいりますの。',
+      Voice.redi: '一瓶也还没记过价。所以这个数现在出不来。',
     
       Voice.minister: 'No bottle has had a price recorded against it, and this figure is therefore not one that can yet be arrived at.',},
   );
@@ -1227,7 +1232,8 @@ abstract final class Copy {
     also: {'zh-HK': '正在等待對方輸入這串碼…', 'zh-TW': '正在等待對方輸入這串碼…', 'ja': '相手を待っています…'},
   
       voices: {
-        Voice.heiress: '在等那边敲进去。……你念。急的又不是本小姐。',
+        Voice.redi: '在等她那边敲完。慢慢来，我不走。',
+      Voice.heiress: '在等那边敲进去。……你念。急的又不是本小姐。',
         Voice.heiressJa: 'あちらが打ち込むのを待っておりますの……お読みなさいませ。べ、別に待っているわけでは……',
         Voice.minister:
             'We are awaiting the entry of this code on the other device.',
@@ -1458,6 +1464,7 @@ abstract final class Copy {
       'ja': 'まだありません。上のフォルダに .courtpack をコピーすると、ここに現れます。',
     },
     voices: {
+      Voice.redi: '还没有。把一个 .courtpack 放进上面那格，它自己会来。',
       Voice.heiress: '还没有。把一个 .courtpack 拷进上面那个目录——它自己就会出现在这里，不用你催。',
       Voice.heiressJa: 'まだ何もありませんわ。上のフォルダに .courtpack を写してちょうだいな——あとは勝手にここへ現れますの。',
       Voice.minister: 'At present, nothing. Place a .courtpack in the directory above, and it will present itself here.'
@@ -2109,6 +2116,7 @@ abstract final class Copy {
     Translated.authored('这不像是一个空庭的配对码。请检查有没有漏字。'),
     Translated.authored("That does not look like a Hollow Court code. Check for missing characters."), also: {'ja': '空庭のペアリングコードではないようです。抜けがないか確認してください。', 'zh-HK': '這不像是一個空庭的配對碼。請檢查有沒有漏字。', 'zh-TW': '這不像是一個空庭的配對碼。請檢查有沒有漏字。'},
     voices: {
+      Voice.redi: '这不像空庭的配对码。少一位就不算，我不猜。',
       Voice.heiress: '这不像是一个空庭的配对码——先检查有没有漏字。少一位都不算数，本小姐不猜。',
       Voice.heiressJa: 'これは空庭のペアリングコードには見えませんの——まず抜けがないかお確かめなさいな。一文字足りなくても駄目ですわ。',
     

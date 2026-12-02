@@ -31,6 +31,18 @@ enum Voice {
   /// it. The owner asked for it on 2026-09-25 the moment the axis existed, and it needed no design: a voice
   /// already carries its own language, which is the rule the test forced.
   heiressJa('ja', 'ツンデレお嬢様'),
+
+  /// 简体中文 · 蕾蒂帕洛音兹 -- the second character, written as her own voice rather than as another register
+  /// of [heiress].
+  ///
+  /// **The two must not read alike, and that is the whole reason this entry exists.** [heiress] is a head of a
+  /// house: long sentences, 「本小姐」, a barb in every line. 蕾蒂 is three years old, a 圣灵, and speaks in short
+  /// observations about concrete things -- what the dew is doing, whether the tea is still hot. The rule the
+  /// character cards state applies here too: a sentence that puts one of their registers in the other's mouth is
+  /// wrong, and the interface copy is no exception.
+  ///
+  /// She shares [heiress]'s language tag, which is what a voice does -- see [textFor] for why that is safe.
+  redi('zh-Hans', '蕾蒂帕洛音兹'),
   ;
 
   const Voice(this.language, this.label);
@@ -67,6 +79,7 @@ enum Voice {
 /// [Voice.plain] is deliberately absent: it is what every language offers on its own.
 const List<Voice> offeredVoices = <Voice>[
   Voice.heiress,
+  Voice.redi,
   Voice.heiressJa,
   Voice.minister,
 ];
