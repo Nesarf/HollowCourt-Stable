@@ -32,9 +32,9 @@
   <Package
       Name="空庭 Hollow Court"
       Manufacturer="S.M.Y.T."
-      Version="1.0.51545"
+      Version="1.0.51546"
       UpgradeCode="7C4E1B62-5A3D-4F18-9E77-2B6D4A0C51E3"
-      ProductCode="8E536480-5D9D-4972-B74A-6EF0AEE2A495"
+      ProductCode="495C9858-E982-4235-A54D-6FC213B138AF"
       Scope="perUser"
       Compressed="yes">
 
@@ -45,6 +45,14 @@
          successfully" and "the new code is on the machine" are two different facts, and the second is the one
          the fourth consequence of this rule exists for: bump Version and ProductCode together, even for a
          rebuild of the same round. -->
+
+    <!-- **2026-12-02, the round that went to 51546.** Version to 1.0.51546 and ProductCode to the GUID beside it,
+         together, for the fifth round in a row. This one is about what the two characters know and what they do
+         with it: both prompts gained a section on telling a real overture from a casual probe, and both gained a
+         second layer of setting that is not always on. The method matters more than the contents here, so the
+         change log records only 进行了一些功能性开发 and points at `character/zh` for the rest. The cards themselves
+         lost their check marks in the same round, seven hundred and forty of them across two languages, and gained
+         two kaomoji where the prose was already describing a face. -->
 
     <!-- **2026-12-02, the round that went to 51545.** Version to 1.0.51545 and ProductCode to the GUID beside it,
          together, for the fourth round in a row. 51544 added a second persona; this one gives her a voice of her

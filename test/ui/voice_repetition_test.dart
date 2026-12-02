@@ -62,31 +62,23 @@ void main() {
   });
 
   test('**the whole set is still there**', () {
-    // A guard against this file passing because the parse found nothing: the three complete voices each cover the
-    // same set of lines, which is what `voice_test` asserts from the other direction.
+    // A guard against this file passing because the parse found nothing: every complete voice covers the same set
+    // of lines, which is what `voice_test` asserts from the other direction.
     //
-    // **`redi` is deliberately outside that set.** A voice is authorship, and hers is written for the sentences a
-    // person actually reads -- an empty cellar, an explanation, an error -- rather than for every line the other
-    // three happen to cover. So she answers eight of the hundred and fifty-six. That is a state to measure rather
-    // than to round up: the last two expectations keep her eight a real, non-empty, strictly smaller set, so a line
-    // that only she carries is caught here instead of quietly refilling itself from the plain line at runtime.
+    // **`redi` joined that set on the day her last line was written.** She began outside it on purpose -- eight
+    // sentences about the places a person actually stops to read -- and this expectation measured her as a strictly
+    // smaller set, with a note saying that when it stopped being true the expectation should go. That day came:
+    // four names now, one count. A line that slips back to plain on any of them is caught here.
     final measured = voices();
-    const complete = <String>['heiress', 'heiressJa', 'minister'];
+    const complete = <String>['heiress', 'heiressJa', 'redi', 'minister'];
     expect(measured.keys, containsAll(complete));
     final counts = {for (final entry in measured.entries) entry.key: entry.value.length};
     final completeCounts = {for (final key in complete) key: counts[key] ?? 0};
     expect(
       completeCounts.values.toSet(),
       hasLength(1),
-      reason: 'the three complete registers cover the same lines: $counts',
+      reason: 'the four complete registers cover the same lines: $counts',
     );
     expect(completeCounts.values.first, greaterThan(100));
-    final partial = counts['redi'] ?? 0;
-    expect(partial, greaterThan(0), reason: 'her voice is written for some of the lines: $counts');
-    expect(
-      partial,
-      lessThan(completeCounts.values.first),
-      reason: 'she is a partial voice; when that stops being true this expectation goes away: $counts',
-    );
   });
 }

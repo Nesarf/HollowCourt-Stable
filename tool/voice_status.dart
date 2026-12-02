@@ -75,7 +75,7 @@ void main(List<String> args) {
   print('  without one:   ${unvoiced.length}');
   print('');
   print('Per voice:');
-  for (final name in ['plain', 'heiress', 'heiressJa', 'minister']) {
+  for (final name in ['plain', 'heiress', 'heiressJa', 'redi', 'minister']) {
     print('  ${name.padRight(11)} ${counts[name] ?? 0}');
   }
 

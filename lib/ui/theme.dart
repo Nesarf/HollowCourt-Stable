@@ -1213,6 +1213,7 @@ abstract final class Copy {
       Voice.heiress: '把下面这串码给对方看，或者输入对方屏幕上的码——两条路，随你挑。只是别把码念错，念错了不猜。',
       Voice.heiressJa: '下のコードを相手にお見せになるか、相手の画面のコードを入力なさるか——道は二つ、お好きな方で。ただ、読み違えないことですわ。',
     
+      Voice.redi: '给她看下面这串。或者把她屏幕上的敲进来。两条路，都行。',
       Voice.minister: 'The code below may be shown to the other device, or the one on its screen may be entered; either course will serve.',},
   
   );
@@ -1274,6 +1275,7 @@ abstract final class Copy {
       Voice.heiress: '一台显示、另一台输入——只有一边看得见屏幕的时候，这是唯一走得通的办法。本小姐没别的招给你。',
       Voice.heiressJa: '片方で表示、もう片方で入力しますの——画面が一つしか見えないときは、これが唯一通る道ですわ。他に手はございませんの。',
     
+      Voice.redi: '一台亮给你看，一台照着敲。只有一块屏幕看得见，就只能这样。',
       Voice.minister: 'One screen displays it and the other enters it -- the only arrangement that commends itself when both screens cannot be seen at once.',},
   
   );
@@ -1292,6 +1294,7 @@ abstract final class Copy {
       Voice.heiress: '两台都显示同一串六位数字，你只要看一眼。……不过两块屏幕得同时看得见，本小姐没法替你并排放好。',
       Voice.heiressJa: '両方の画面に同じ六桁が出ますの。見比べるだけでよろしくてよ。ただし、二つの画面が同時に見えていなくてはなりませんわ。',
     
+      Voice.redi: '两块都亮同一串六位。对一下前三位和后三位。屏幕得摆在一块儿。',
       Voice.minister: 'Both screens show the same six digits, and a glance is all that is required. The two screens must be in view at the same time.',},
   
   );
@@ -1316,6 +1319,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '两台各算出这串数字——握手相同才会一致。一边一样、一边不一样？那就是中间有人接了手，别信。',
       Voice.heiressJa: '二台がそれぞれこの数字を出しますの——同じ握手なら一致しますわ。片方だけ違う？なら間に誰かが割り込んでいますの。信じてはなりません。',
+      Voice.redi: '两边各算一遍，握的是同一只手，数才对得上。一边一个样，就是中间有人插进来。',
       Voice.minister: 'Each machine derives the number from the handshake; agreement means nothing interposed itself. Where one side differs, do not trust the exchange.'
           'an uninterrupted conversation. Should one side differ, the difference is itself the '
           'finding: somebody is relaying between you.',
@@ -1349,6 +1353,7 @@ abstract final class Copy {
       Voice.heiress: '不一致就直接放弃这次同步，不会重试——六位数字只够用一次，重来也没有第二次。',
       Voice.heiressJa: '一致しなければ、この同期はあきらめますの。やり直しはしませんわ——六桁は一度きりで足りる数字ですの。',
     
+      Voice.redi: '对不上，这次就不算。不重来。六位数只够用一回。',
       Voice.minister: 'A difference is taken as the sync being given up rather than retried; six digits serve exactly once, and no more.',},
   
   );
@@ -1363,6 +1368,7 @@ abstract final class Copy {
       Voice.heiress: '通过 USB 直连（ADB 转发）——线插好，本小姐替你把话说进去。',
       Voice.heiressJa: 'USB で直結ですわ（ADB 転送）——線をつないでおきなさいな、わたくしが代わりに話を通しますの。',
     
+      Voice.redi: 'USB 接上，直接说（ADB 转发）。',
       Voice.minister: 'Direct by USB (ADB forwarding), which requires only the cable.',},
   
   );
@@ -1395,6 +1401,7 @@ abstract final class Copy {
       Voice.heiress: '转发已经架好了——这串地址就是对方的连接地址，数据从你这边转过去。地址别抄错，抄错了本小姐不替你重来。',
       Voice.heiressJa: '転送はもう立っておりますわ——このアドレスが相手の接続先、データはあなたの側から転がっていきますの。書き写し間違えないこと。間違えても、やり直しは手伝いませんわよ。',
     
+      Voice.redi: '桥搭好了。这串是她的地址。东西只从线上过，不出这条线。',
       Voice.minister: 'The forward is established. This is the address to which the other side connects, and the datagrams are confined to the cable:',},
   
   );
@@ -1409,6 +1416,7 @@ abstract final class Copy {
       Voice.heiress: 'U 盘搬运（.courtpack）——没有网也行，这是那条走得通的路。',
       Voice.heiressJa: 'USB メモリでの運搬ですわ（.courtpack）——網が無くてもよろしくてよ、これが通る道ですの。',
     
+      Voice.redi: 'U 盘捎过去（.courtpack）。',
       Voice.minister: 'Carriage on a USB drive (`.courtpack`), which serves where no network does.',},
   
   );
@@ -1428,6 +1436,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '导成一个文件，拷到另一台再导进去——没有网也行。对，这是隔离网里唯一走得通的路。不过有件事得先说在前头：它不是备份，导入永远只是并进你自己的日志，导两次也不会多出东西。',
       Voice.heiressJa: 'ファイルに書き出して、もう一台に写して取り込みますの。網がなくても使えますわ。……クライアント分離の網では、それが唯一通る道ですの。ただし、バックアップではございません。取り込みはいつも自分の記録に併合されるだけで、二度やっても増えませんわ。',
+      Voice.redi: '写成一个文件，拷过去，再放进来。没网也能用——隔开的网里只有这条路走得通。它不是备份。放进来只是并进你自己的记录，放两遍也不会多。',
       Voice.minister: 'A single file, carried and imported; no network needed, and under client isolation it is the only course. Not a backup: an import merges into your own log, and doing it twice adds nothing.'
           'network, which is the only reason it works at all where clients are isolated. It is '
           'not a backup and is not to be trusted as one: an import is always merged into your '
@@ -1547,6 +1556,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '你挑哪条，我就只走哪条——别的链路我不会偷偷替你试。哼，这是为了我自己省事。',
         Voice.heiressJa: 'お選びになった一本だけを使いますの。他に落ちるなどということはございませんのよ。……わたくしの手間が省けるだけですわ。',
+        Voice.redi: '选哪条，就走哪条。别的不试。',
         Voice.minister:
             'The link selected is the only link used; there is no fallback to another.',
       },);
@@ -1569,6 +1579,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '广播过不去隧道。要能见上，只能靠配对码——或者本来就认得。……所以附近那栏空的，别怪我没说。',
         Voice.heiressJa: 'トンネルはブロードキャストを通しませんの。ですから両端はペアリングコードか、以前にお会いしたという事実だけが頼りですわ。近くの機器の一覧は空になりますのよ。……申し上げましたわね。',
+        Voice.redi: '隧道里喊不出声。所以只能靠配对码，或者以前见过。附近那栏会空着。',
         Voice.minister:
             'A broadcast will not cross a tunnel; the two ends must therefore rely on a pairing code or on a previous acquaintance. The list of nearby devices will be empty.',
       },);
@@ -1581,6 +1592,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '哪条链路都行。这种小事别问我。……我又不是挑不了。',
         Voice.heiressJa: 'どの経路でも構いませんわ。こんなこと、わたくしに訊かないでくださいませ。',
+        Voice.redi: '都行。哪条都能走。',
         Voice.minister:
             'No restriction; any link will serve.',
       },);
@@ -1602,6 +1614,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '它连局域网地址都没有。……接上网再说。找是我来找，反正闲着。',
         Voice.heiressJa: 'この機械、LAN の住所も持っておりませんの。……先に繋いでくださいませ。探すのはわたくしが。暇ですもの。',
+        Voice.redi: '这台还没连上。没有地址，就找不着人。',
         Voice.minister:
             'This machine is not, at present, in possession of a LAN address.',
       },);
@@ -1628,6 +1641,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '同一个网里、此刻正在报上名号的设备——名字只是自称，算数的是指纹与握手。名字看看就好。',
       Voice.heiressJa: '同じ網の中で、いま名乗っている端末ですわ——名前は自称にすぎませんの。効くのは指紋とハンドシェイク。名前は眺めるだけになさいな。',
+      Voice.redi: '同一个网里，正在报名字的那些。名字是它自己说的。算数的是指纹和握手。',
       Voice.minister: 'Machines on this network announcing themselves now. A name is a claim; the fingerprint and the handshake are what count.'
           'an assertion and nothing more; what counts is the fingerprint and the handshake that '
           'follows it.',
@@ -1673,6 +1687,7 @@ abstract final class Copy {
       Voice.heiress: '名字只是自称——指纹才是它唯一没法随口说出来的东西。核对指纹，别核对名字 —— 名字谁都能编。',
       Voice.heiressJa: '名前は自称にすぎませんの——指紋こそ、口から出任せにできない唯一のものですわ。見るべきは指紋、名前ではございませんの。',
     
+      Voice.redi: '名字谁都能报。指纹说不出假话。看清了指纹，再按。',
       Voice.minister: 'A name is a claim and nothing more. The fingerprint is the one particular in which a device cannot be inventive about itself, and it is to be read before the button is pressed.',},
   
   );
@@ -1714,6 +1729,7 @@ abstract final class Copy {
       Voice.heiress: '已记住——上次见面学过它的密钥，这次不用再对码。',
       Voice.heiressJa: '記憶済みですわ——前回お会いしたときに鍵を覚えましたから、今度はコードを合わせずに済みますの。',
     
+      Voice.redi: '见过。上次把她的钥匙记下来了。这次不用再对码。',
       Voice.minister: 'Remembered: the key was learned at the previous meeting, and no code is needed now.',},
   
   );
@@ -1730,6 +1746,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '陌生。……本小姐不认识它。才不是忘了。',
         Voice.heiressJa: '初対面ですわ。……存じ上げませんもの。忘れたのではありませんことよ。',
+        Voice.redi: '没见过。这台不认识她。',
         Voice.minister:
             'Unknown -- no prior acquaintance with this machine is recorded.',
       },);
@@ -1752,6 +1769,7 @@ abstract final class Copy {
       Voice.heiress: '直接用上次学到的密钥同步——不用再对数字。省下的那点功夫，你自己看着用。',
       Voice.heiressJa: '前回覚えた鍵でそのまま同期しますの——数字を照合する必要はありませんわ。省いた手間は、ご自由にお使いなさいな。',
     
+      Voice.redi: '用上次记住的钥匙。不用再对数。',
       Voice.minister: 'The sync proceeds on the key learned on the previous occasion; there are no digits requiring comparison.',},
   
   );
@@ -1768,6 +1786,7 @@ abstract final class Copy {
       Voice.heiress: '两台各显示六位数字——对上了才开始同步。对不上就别往下走，没有例外。',
       Voice.heiressJa: '二台がそれぞれ六桁の数字を出しますの——一致してはじめて同期が始まりますわ。合わなければ先へ進まないこと、例外はございませんの。',
     
+      Voice.redi: '两边各亮六个数。一样，才开始。',
       Voice.minister: 'Both devices will show six digits, and the sync commences only in the event that they agree.',},
   
   );
@@ -1800,6 +1819,7 @@ abstract final class Copy {
       Voice.heiress: '附近的设备现在可以点到这台机器——想连就连，本小姐不拦。',
       Voice.heiressJa: '近くの端末から今この機械に届きますわ——つなぎたければおつなぎなさいな、止めはいたしませんの。',
     
+      Voice.redi: '旁边的设备现在叫得到这台。',
       Voice.minister: 'This machine is presently reachable from nearby devices.',},
   
   );
@@ -1825,6 +1845,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '真被挡住的机器往往一声不响——对面只看到一次超时，问也问不出来。所以这里由宿主替它开口。',
       Voice.heiressJa: '本当に止められている端末はたいてい何も言わないの——相手にはタイムアウトが一度見えるだけ。だからここはホストが代わりに口を開くのよ。',
+      Voice.redi: '被挡住的机器不出声。对面只等来一次没回应。所以这句由这台替它说。',
       Voice.minister:
           'A machine that is genuinely being blocked tends to say nothing at all, and the other '
           'side observes only a timeout. It falls to the host, therefore, to speak on its behalf '
@@ -1844,6 +1865,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '外面连不连得进来。……这种事还要我亲自看。哼。',
         Voice.heiressJa: '外から届くかどうか、確かめてまいりますの。……こんなこと、わたくしがしなくてはなりませんの？',
+        Voice.redi: '看看外面进不进得来。',
         Voice.minister:
             'It would be advisable to establish whether this machine can be reached.',
       },);
@@ -1879,6 +1901,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '门是开着的——本小姐没把谁拦在外面。局域网里的谁，现在都连得上。',
       Voice.heiressJa: '門は開いておりますわ——わたくし、誰も締め出してはおりませんの。同じネットワークの誰でも、今なら届きますわ。',
+      Voice.redi: '门开着。网里的谁都能进来。',
       Voice.minister: 'The machine may be reached from the network at this moment; nothing is being kept out.'
           'obstruction of ours stands in the way, and we would prefer it understood that none was intended.',
     },
@@ -1897,6 +1920,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '入站被防火墙挡住了——这个程序没有任何一条入站规则覆盖它。所以它连回应都没发出去，本小姐只是替它把话说出来。',
       Voice.heiressJa: '受信はファイアウォールに止められておりますの——このプログラムを覆う受信規則が一つもございません。だから応答も届かないのですわ。',
+      Voice.redi: '进不来。没有一条规则给这个程序开着门。它连回话都没有。',
       Voice.minister: 'Inbound traffic is stopped, because no inbound rule covers this program. It follows that no answer is returned, and the machine has nothing of its own to report.'
           'inbound rule has been made to cover this program. That is not so much a decision as an omission.',
     },
@@ -1916,6 +1940,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '门是有的，只是没给这一种客人开——规则在，可它管不着这台机器现在待的这种网络。',
       Voice.heiressJa: '門はございますの。ただ、今のこのお客様には開いておりませんの——規則はあっても、この端末が今いる種別を覆ってはおりませんわ。',
+      Voice.redi: '规则有。只是管不到这台现在连的这种网。',
       Voice.minister: 'The rule exists; the difficulty is one of scope. It does not extend to the category of network the machine is presently on.'
           'machine currently finds itself in -- a distinction the firewall draws, and one we are obliged to report.',
     },
@@ -1934,6 +1959,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '只在自家屋里应声，外面听不见——监听只绑在本机回环上。局域网里的设备，等到什么时候都一样连不上。',
       Voice.heiressJa: '自分の部屋でしか返事をしておりませんの——待ち受けがループバックだけ、ですから。同じネットワークからは、いつまでお待ちになっても届きませんわ。',
+      Voice.redi: '只在屋里应声。屋外永远听不见。',
       Voice.minister: 'Bound to the loopback alone, so it answers inside its own room. From the local network it will never be reached, however long the wait.'
           'else can enter -- and the network will wait for a reply that was never addressed to it.',
     },
@@ -1952,6 +1978,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '连门牌号都没有，叫别人怎么找上门——这台机器现在没有局域网地址，附近的设备连地址都拿不到。',
       Voice.heiressJa: '表札も無いのに、どう訪ねて来いと申しますの——この端末には今、ネットワークの住所がありませんの。近くの端末は接続先すら持てませんわ。',
+      Voice.redi: '连门牌都没有。想找也找不到。',
       Voice.minister: 'This machine has, at present, no address on the local network. A neighbour seeking it cannot even be given one to try.'
           'nothing to seek; the difficulty precedes any question of permission.',
     },
@@ -1971,6 +1998,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '查不出来就是查不出来——本小姐不为看不见的事编答案。这台机器不是 Windows，要么那工具根本不在。',
       Voice.heiressJa: '分からないものは分からないのですわ——見えないことをでっち上げたりはしませんの。Windows ではないか、その道具が無いか、ですわ。',
+      Voice.redi: '看不出来。不是 Windows，就是那工具不在这台。我不编。',
       Voice.minister: 'I am unable to give you a determination. This is not Windows, or the instrument in question is absent.'
           'unavailable; either way, an answer would be a guess wearing the clothes of a finding.',
     },
@@ -1994,6 +2022,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '管着这程序的入站规则。就这几条，记着。……不是我要你记的。',
         Voice.heiressJa: 'このアプリに効いております受信の規則ですわ。……これだけですの。',
+        Voice.redi: '管着这个程序的、进来的规则。',
         Voice.minister:
             'Inbound rules applying to this program.',
       },);
@@ -2025,6 +2054,7 @@ abstract final class Copy {
       Voice.heiress: '监听端口每次都不一样——所以规矩是按程序放行，不是按端口。端口变来变去，本小姐不想每次都替你改一遍。',
       Voice.heiressJa: '待ち受けポートは毎回変わりますの——だからポート単位ではなく、プログラム単位で許可しますわ。ポートが変わるたびに、わたくしが書き直すわけにはまいりませんの。',
     
+      Voice.redi: '端口每次都换。所以按程序放，不按端口。',
       Voice.minister: 'The listening port differs on each occasion, which is why the permission is extended to the program rather than to a port.',},
   
   );
@@ -2050,6 +2080,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '令牌你自己想一个。空着我也没意见。……随便你。',
         Voice.heiressJa: 'トークンはご自分でお決めなさいませ。空でも構いませんのよ。……ご随意に。',
+        Voice.redi: '令牌你自己起。空着也行。',
         Voice.minister:
             'A token of your own choosing, which may be left empty.',
       },);
@@ -2071,6 +2102,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '6 到 8 位，字符里没有 I、O、0、1——本小姐替你看过了，省得你认错。令牌是这串码里唯一的秘密：短了，就等于把第一次见面让给别人。',
       Voice.heiressJa: '6〜8 文字、I・O・0・1 は使えませんの——見間違えないように。トークンはこのコードで唯一の秘密ですわ。短ければ、初対面を他人に譲るだけのことよ。',
+      Voice.redi: '六到八位。没有 I、O、0、1，省得看错。这串码里只有令牌是秘密。太短，第一次见面就给别人了。',
       Voice.minister: 'Six to eight characters, from which I, O, zero and one are excluded, that the reading not be mistaken. The token is the only secret in the code: one too brief hands the first meeting to another.'
           'is the only secret the code contains; a short one merely permits somebody else to '
           'complete the introduction on your behalf.',
@@ -2154,6 +2186,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这台设备连自己的身份都没存下来。……刚才记住的那些设备，重启之后就不认得了。本小姐提醒过你。',
       Voice.heiressJa: 'この端末は自分の身元を保存できませんでしたの。……さっき覚えた端末も、再起動すれば忘れてしまいますわ。',
+      Voice.redi: '它没能记住自己。刚才记住的那些，重启就忘了。',
       Voice.minister: 'The device has not been able to store its own identity, and the devices just remembered will be forgotten upon restart.',
     },
   );
@@ -2188,6 +2221,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '同一个东西有几种叫法，写在这里，本小姐就当它们是一件事——利口酒＝力娇＝力娇酒，安高天娜＝安哥斯图拉，马天尼＝马提尼，菲士＝菲兹，金酒＝琴酒，蓝柑＝蓝橙。别问为什么，这是你写的。',
       Voice.heiressJa: '同じものが幾つもの名前で呼ばれるでしょう。ここにお書きになれば、アプリは同じ一つのこととして扱いますの——利口酒＝力娇＝力娇酒、安高天娜＝安哥斯图拉、马天尼＝马提尼、菲士＝菲兹、金酒＝琴酒、蓝柑＝蓝橙。……決めたのはあなたですわよ。',
+      Voice.redi: '一样东西几个名字，写在这儿，就当一回事。利口酒＝力娇＝力娇酒，安高天娜＝安哥斯图拉，马天尼＝马提尼，菲士＝菲兹，金酒＝琴酒，蓝柑＝蓝橙。这些是你写的。',
       Voice.minister: 'Several names for one thing, set down here, are thereafter treated as one: 利口酒 = 力娇 = 力娇酒, 安高天娜 = 安哥斯图拉, 马天尼 = 马提尼, 菲士 = 菲兹, 金酒 = 琴酒, 蓝柑 = 蓝橙.'
           '= 力娇 = 力娇酒, and the rest of them. The application does not adjudicate which name is '
           'correct; it declines to care.',
@@ -2210,6 +2244,7 @@ abstract final class Copy {
       Voice.heiress: '一行一组——等号前是要显示的名字，等号后是别的叫法，逗号分开。以 # 开头的行只是备注，别当成能写注释的地方，它不会听你的。',
       Voice.heiressJa: '1行に1組ですわ——「=」の前が表示したい名前、後ろが別の呼び方、カンマ区切り。 # で始まる行はメモですの。注釈を書く場所ではございませんわ。',
     
+      Voice.redi: '一行一组。等号前是要显示的名字，后面是别的叫法，逗号分开。开头是 # 的那行只是备注。',
       Voice.minister: 'One group occupies one line: the name to be shown, then "=", then the other names, separated by commas. A line beginning with # is a note, and not a place for commentary.',},
   
   );
@@ -2247,6 +2282,7 @@ abstract final class Copy {
       Voice.heiress: '有一行读不懂，先改掉它——否则保存会悄悄丢掉那一行。本小姐不替你收拾这个。',
       Voice.heiressJa: '読めない行が一行ありますの。先にお直しなさいな——そのまま保存すれば、その行は黙って消えますわ。後始末は引き受けませんことよ。',
     
+      Voice.redi: '有一行读不懂。先改。不然存的时候它就不见了，也不说一声。',
       Voice.minister: 'A line has not been readable. It is to be corrected first: a save at this juncture would drop that line without saying so.',},
   
   );
@@ -2296,6 +2332,7 @@ abstract final class Copy {
       Voice.heiress: '这台机器叫什么——例如 NesarfDX。名字随你取，别太短就行。',
       Voice.heiressJa: 'この機械のお名前ですわ、例えば NesarfDX。お好きにつけてよろしくてよ、ただし短すぎないこと。',
     
+      Voice.redi: '这台叫什么。比如 NesarfDX。',
       Voice.minister: 'What this machine is called, for instance NesarfDX',},
   
   );
@@ -2321,6 +2358,7 @@ abstract final class Copy {
       Voice.heiress: '你自己的酒窖叫什么，例如「空庭」——名字随你，别太短就行。',
       Voice.heiressJa: 'ご自分の酒蔵の名前ですわ、例えば「空庭」——お好きにつけてよろしくてよ、ただし短すぎないこと。',
     
+      Voice.redi: '你的酒窖叫什么。比如 空庭。',
       Voice.minister: 'What your own cellar is called, for instance 空庭',},
   
   );
@@ -2354,6 +2392,7 @@ abstract final class Copy {
       Voice.heiress: '名字是选了「空庭」，可还没给空庭起名——现在对方看到的还是设备名。起一个吧，本小姐不会替你取。',
       Voice.heiressJa: '名前は「空庭」をお選びですけれど、まだ空庭にお名前をつけておりませんの——今、相手に見えているのは端末名のままですわ。おつけなさいな、わたくしが代わりに名付けてはあげませんのよ。',
     
+      Voice.redi: '选了空庭这个名字，还没给酒窖起名。现在对面看到的还是设备名。',
       Voice.minister: 'The cellar name has been chosen, but the cellar has not yet been given one, and it is the device name that accordingly goes out.',},
   
   );
@@ -2375,6 +2414,7 @@ abstract final class Copy {
       Voice.heiress: '可以只给一个货架——其余的酒不会被传过去。给多少你自己定，本小姐不多拿。',
       Voice.heiressJa: 'ひとつの棚だけに限ってもよろしくてよ——残りの酒はそちらへ渡りませんわ。どこまで渡すかはご自分でお決めなさいな。',
     
+      Voice.redi: '只给一格也行。别的不会过去。',
       Voice.minister: 'A share may be confined to a single shelf. Everything else remains here.',},
   
   );
@@ -2412,6 +2452,7 @@ abstract final class Copy {
       Voice.heiress: '连不上时，可以把码里的地址改成对方屏幕上显示的那个。地址对不上，谁也连不上谁。',
       Voice.heiressJa: 'つながらないときは、コードの中の住所を、相手の画面に出ているものに書き換えてもよろしくてよ。住所が合わなければ、誰も誰にもつながりませんわ。',
     
+      Voice.redi: '连不上，就把码里的地址改成她屏幕上那个。',
       Voice.minister: 'Where a connection cannot be made, the address within the code may be corrected by hand to the one on the other screen.',},
   
   );
@@ -2436,6 +2477,7 @@ abstract final class Copy {
       Voice.heiress: '第一次用配对码见面时，各记下对方的密钥——之后就不必再输码。记住的是它，不是你的记性。',
       Voice.heiressJa: '初回にペアリングコードで顔を合わせたおり、互いの鍵を控えますの——以後はコードを入れずに済みますわ。頼りになるのはそれであって、あなたの記憶力ではございませんの。',
     
+      Voice.redi: '第一次用配对码见面，两边各记下对方的钥匙。以后不用再输。',
       Voice.minister: 'The first meeting is authenticated by the pairing code; each side learns the other key, and no code is needed after that.',},
   
   );
@@ -2449,6 +2491,7 @@ abstract final class Copy {
       Voice.heiress: '还没有记住任何设备——配对成功一次就会记下。本小姐不替你记，它自己记。',
       Voice.heiressJa: 'まだどの端末も記憶しておりませんの——一度成功すれば記憶しますわ。わたくしが覚えるのではなく、これが覚えるのですの。',
     
+      Voice.redi: '还一个都不认得。见过一次，就记住了。',
       Voice.minister: 'No devices are as yet remembered. A single successful pairing is sufficient.',},
   
   );
@@ -2482,6 +2525,7 @@ abstract final class Copy {
       Voice.heiress: '两边已经一样了，没有需要传的——本小姐不替你找事做。',
       Voice.heiressJa: '両側はもう同じですわ、送るものは何もございませんの——余計な仕事を探してはあげませんわ。',
     
+      Voice.redi: '两边一样了。没东西要搬。',
       Voice.minister: 'The two sides are already the same, and there is nothing to convey.',},
   );
 
@@ -2543,6 +2587,7 @@ abstract final class Copy {
       Voice.heiress: '条码只有 8、12、13 或 14 位这几种——长度不对，本小姐认不出来，也不打算猜。',
       Voice.heiressJa: 'バーコードは 8、12、13、14 桁のどれかですわ——長さが違えば、わたくしには読めませんの。',
     
+      Voice.redi: '条码只有 8、12、13、14 位。别的不认得，也不猜。',
       Voice.minister: 'A barcode is 8, 12, 13 or 14 digits; at any other length it cannot be read.',},
   );
   static const barcodeProblemCheck = CopyLine.withLanguages(
@@ -2552,6 +2597,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '最后一位错了。……又不是我算的。应该是 ',
         Voice.heiressJa: '最後の一桁が違いますの。……わたくしが数えたのではありませんわ。正しくは ',
+        Voice.redi: '最后一位不对。应该是 ',
         Voice.minister:
             'The check digit is not correct. It should read ',
       },);
@@ -2566,6 +2612,7 @@ abstract final class Copy {
       Voice.heiress: '这个条码还没记过，保存时会记下——记错了，回头自己来改，本小姐可不替你认。',
       Voice.heiressJa: 'このバーコードはまだ記録しておりませんの、保存なさったときに記録されますわ——間違えたら、あとでご自分でお直しなさいな。',
     
+      Voice.redi: '这个条码没见过。存的时候会记下。',
       Voice.minister: 'This barcode has not been recorded before; it is recorded on saving.',},
   );
 
@@ -2586,6 +2633,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '把条码放进框里。对上焦，我念给你听。',
       Voice.heiressJa: '枠の中に入れて。ピントが合えば、こちらで読み取りますわ。',
+      Voice.redi: '把条码放进框里。对上了，它自己念出来。',
       Voice.minister: 'The code should be placed within the frame; it is read once in focus.',
     },
   );
@@ -2600,6 +2648,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这台机器没有摄像头。只能手打了，别嫌慢。',
       Voice.heiressJa: 'この機械にカメラはありませんの。手で打つしかありませんわね。',
+      Voice.redi: '这台没有摄像头。只能手打。',
       Voice.minister: 'No camera is available on this machine; the code will have to be typed.',
     },
   );
@@ -2614,6 +2663,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '没有摄像头权限，扫不了。到系统设置里允许一下，再来找我。',
       Voice.heiressJa: 'カメラの権限がありませんので、読み取れませんわ。システム設定でお許しになってから、またお声がけください。',
+      Voice.redi: '没有摄像头权限。去系统设置里放行，再来。',
       Voice.minister: 'The camera permission has not been granted, so scanning cannot begin; it may be allowed in the system settings.',
     },
   );
@@ -2649,6 +2699,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '目录里没有这个码。小厂子的酒常常查不到，这跟你的输入没关系。',
       Voice.heiressJa: 'カタログにこのコードはありませんの。小さな蒸留所のお酒は載っておりませんでしょう。入力の誤りではございませんわ。',
+      Voice.redi: '目录里没有这个码。小厂子的酒常常查不到。你没打错。',
       Voice.minister: 'The catalogue holds no such code. A small distillery is frequently absent from it, and that is not a fault in the entry.',
     },
   );
@@ -2663,6 +2714,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '没能问到目录。要么是网断了，要么是那边不理人——两件事本小姐分得清。',
       Voice.heiressJa: 'カタログに問い合わせられませんでしたの。回線が切れているのか、向こうが応じないのか——そこは区別して差し上げますわ。',
+      Voice.redi: '问不到目录。要么没网，要么那边没应。',
       Voice.minister: 'The catalogue did not answer, which may mean the network is down or that it declined to respond; the two are reported separately.',
     },
   );
@@ -2697,6 +2749,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '先开口。本小姐等着——别让我等太久。',
       Voice.heiressJa: '先に口を開きなさいな。待って差し上げますわ——あまり長くは待ちませんけど。',
+      Voice.redi: '你先说。',
       Voice.minister: 'You may begin; the floor is yours, though not indefinitely.',
     },
   );
@@ -2711,6 +2764,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '对话还没打开。设置里那张卡上有开关——开了本小姐才听得见，别在这儿白喊。',
       Voice.heiressJa: '会話が切ってありますの。設定のカードにスイッチがあります——入れないと、こちらの耳には届きませんわ。',
+      Voice.redi: '对话还关着。设置那张卡上有开关。开了才出得去。',
       Voice.minister: 'The conversation is switched off; the switch is on its card in the settings, and nothing is sent until it is on.',
     },
   );
@@ -2725,6 +2779,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '还没填 key。到设置最下面那一段填上——不然本小姐听不见你说话。',
       Voice.heiressJa: 'キーがまだありませんの。設定のいちばん下に入れてくださいまし——でないと、あなたの声が届きませんわ。',
+      Voice.redi: '还没填 key。在设置最下面。填了，她才听得见。',
       Voice.minister: 'No key has been provided; it is entered at the foot of the settings, without which nothing can be heard.',
     },
   );
@@ -2739,6 +2794,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: 'key 被拒了。要么你抄错，要么那边把它作废了——自己去查，本小姐查不到这种账。',
       Voice.heiressJa: 'キーが拒否されましたの。写し間違いか、向こうで無効にされたか。そこまではこちらでは分かりませんわ。',
+      Voice.redi: 'key 被拒了。抄错了，或者那边作废了。',
       Voice.minister: 'The key was refused, which means it was mistyped or has been cancelled; that distinction is not visible from here.',
     },
   );
@@ -2753,6 +2809,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '那边不肯答。多半是额度见底了——去看看你的账，别怪本小姐。',
       Voice.heiressJa: '向こうが応じませんの。たいていは利用枠が尽きたせいですわ——そちらでご確認なさいな。',
+      Voice.redi: '那边不答。大概是额度用完了。',
       Voice.minister: 'The other end declined; an exhausted quota is the ordinary cause, and it is visible in your own account.',
     },
   );
@@ -2767,6 +2824,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '连不上。网、地址、还是那边根本没开着——三样里总有一样不对。',
       Voice.heiressJa: 'つながりませんの。回線か、アドレスか、それとも向こうが動いていないか。どれかですわ。',
+      Voice.redi: '连不上。看看网，或者地址。',
       Voice.minister: 'It could not be reached: the network, the address, or a service that is not running. One of the three.',
     },
   );
@@ -2785,6 +2843,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '查得也太多了。四轮够本小姐翻的了——你把问题拆小一点再来。',
       Voice.heiressJa: '調べすぎですわ。四度で打ち切りました——ご質問を小分けになさいな。',
+      Voice.redi: '她查得太多了。问到第四轮就停了。把问题拆小点。',
       Voice.minister: 'The archive was consulted four times, at which point this end stopped; the question wants dividing.',
     },
   );
@@ -2843,6 +2902,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '本小姐替你记这一瓶。要就要，不要就说话。',
       Voice.heiressJa: 'わたくしがこれを記録いたしましょう。ご入用でなければそう仰いなさいな。',
+      Voice.redi: '她想替你记下这一瓶。',
       Voice.minister: 'I would record this bottle; the decision to accept remains yours.',
     },
   );
@@ -2891,6 +2951,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '记下了。下一次别让我问第二遍。',
       Voice.heiressJa: '記録いたしました。次からは二度聞かせないでくださいな。',
+      Voice.redi: '记下了。',
       Voice.minister: 'It has been recorded.',
     },
   );
@@ -2911,6 +2972,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '已经是最新的了。没什么可给你换的，别白跑一趟。',
       Voice.heiressJa: 'もう最新ですわ。差し上げるものはありませんから、無駄足でしたね。',
+      Voice.redi: '已经最新了。',
       Voice.minister: 'This build is already the newest release; there is nothing to replace.',
     },
   );
@@ -2925,6 +2987,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '仓库那边有更新的了——要不要，你自己决定。',
       Voice.heiressJa: 'リポジトリに新しいものが出ておりますわ。どうなさるかはご自分で。',
+      Voice.redi: '仓库里有新的。',
       Voice.minister: 'A newer release exists; whether to take it is your decision rather than ours.',
     },
   );
@@ -2939,6 +3002,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '问不到仓库。要么网断了，要么那边不理人——这种账本小姐也没法替你查。',
       Voice.heiressJa: 'リポジトリに届きませんでしたの。回線か、向こうが応じないか。そこまでは分かりませんわ。',
+      Voice.redi: '问不到仓库。要么没网，要么那边没应。',
       Voice.minister: 'The repository did not answer, which may be the network or the service; the distinction is not visible from here.',
     },
   );
@@ -2986,6 +3050,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '还没有。本小姐还没动过你的东西。',
       Voice.heiressJa: 'まだ何も。あなたのものには手を付けておりませんわ。',
+      Voice.redi: '还没有。她没动过手。',
       Voice.minister: 'Nothing as yet; no action has been taken.',
     },
   );
@@ -3026,6 +3091,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '照片附上了。要问什么，趁本小姐还看着。',
       Voice.heiressJa: '写真は添えましたわ。何をお聞きになるか、早めに。',
+      Voice.redi: '照片附上了。问她这是什么。',
       Voice.minister: 'A photograph has been attached; the question about it may follow.',
     },
   );
@@ -3042,6 +3108,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '覆盖安装不动它。卸载就会一起清掉——到时候自己重新填，别来问本小姐。',
       Voice.heiressJa: '上書き更新では残ります。アンインストールすれば一緒に消えますわ——そのときはご自分で入れ直しなさいな。',
+      Voice.redi: '覆盖装不动它。卸了就连它一起清掉。',
       Voice.minister: 'An update leaves it in place; a removal does not. The key would then have to be entered once more.',
     },
   );
@@ -3070,6 +3137,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: 'key 加密搁在这台机器上。地址和模型名明面写着，你爱改就改。',
       Voice.heiressJa: 'キーはこの機械に暗号化して置いておきますわ。接続先とモデル名はそのまま書いておきますから、ご自由に。',
+      Voice.redi: 'key 加密封在这台里。地址和模型名明着放，你好改。',
       Voice.minister: 'The key is sealed on this machine; the address and the model are stored plainly, for correction.',
     },
   );
@@ -3086,6 +3154,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '出自 Open Food Facts，ODbL。只把这串数字递出去，你家酒窖的事本小姐一个字都没提。',
       Voice.heiressJa: 'Open Food Facts、ODbL でございます。差し出したのはこの数字だけで、酒蔵のことは一言も申しておりませんわ。',
+      Voice.redi: '来自 Open Food Facts，ODbL。只把这串数字递出去。酒窖的事一个字没说。',
       Voice.minister: 'Sourced from Open Food Facts under ODbL. The digits alone were transmitted; no fact about the cellar was.',
     },
   );
@@ -3112,6 +3181,7 @@ abstract final class Copy {
       Voice.heiress: '，其中包含你酒窖里的内容（瓶子与剩余量）。把话说到这份上，你自己掂量。',
       Voice.heiressJa: '（ボトルと残量を含む）——ここまで申せば、お分かりですわね。',
     
+      Voice.redi: '，里面有你的瓶子，还有余量。',
       Voice.minister: ', including that which is in your cellar (bottles and what remains).',},
   );
   static const adapterLocalHost = CopyLine.withLanguages(
@@ -3126,6 +3196,7 @@ abstract final class Copy {
       Voice.heiress: '这个地址就在本机——请求不离开这台设备。它一步都没出过门。',
       Voice.heiressJa: 'この宛先は同じマシンの上ですわ——要求は端末の外に出ませんの。一歩も外へ出ておりませんことよ。',
     
+      Voice.redi: '地址就在这台里。话没出门。',
       Voice.minister: 'That address is on this machine, and the request accordingly does not leave the device.',},
   );
 
@@ -3186,6 +3257,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '容量写个正数。零和负数我不收。……这是规矩，不是针对你。',
         Voice.heiressJa: '容量は正の数で。ゼロやマイナスはお受け取りいたしませんの。……規則ですわ、あなたのためではありませんのよ。',
+        Voice.redi: '容量写正数。零和负的，我不收。',
         Voice.minister:
             'A positive figure would be required for the volume.',
       },);
@@ -3199,6 +3271,7 @@ abstract final class Copy {
       Voice.heiress: '没有酒库，也就没有可选的配料——先把它建起来。等着它自己长出来，那可等不到。',
       Voice.heiressJa: 'ライブラリが無ければ、選べる材料もありませんの——まずそれをご用意なさいな。勝手に生えてくるのを待っても、来ませんわよ。',
     
+      Voice.redi: '没有酒库，就没得挑。先建一个。',
       Voice.minister: 'There being no library, there is nothing from which to choose. It would be as well to establish one first.',},
   );
 
@@ -3214,6 +3287,7 @@ abstract final class Copy {
       Voice.heiress: '从酒库已有的配料里选一格。名字要对得上——对得上，配方才认得这瓶酒。名字对不上，本小姐也认不出它是什么。',
       Voice.heiressJa: 'ライブラリにある材料から一枠お選びなさいな。名前が一致してこそ、レシピがこの瓶を認識しますの。名前が違えば、わたくしにも何の瓶か分かりませんわ。',
     
+      Voice.redi: '从酒库里挑一格。名字得对得上。对不上，配方就不认得这瓶。',
       Voice.minister: 'The choice is made from the ingredients the library holds. The name must correspond, or the recipes will not know this bottle.',},
   );
 
@@ -3229,6 +3303,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '原料。库里有的，和本小姐这里记着的，都在下面。',
       Voice.heiressJa: '材料。ライブラリにあるものと、あたしが預かっているもの、両方ここ。',
+      Voice.redi: '原料。库里有的，和你自己加的，都在下面。',
       Voice.minister: 'Ingredients -- what the library carries, and what one has added to it.',
     },
     also: {'ja': '材料', 'zh-HK': '原料', 'zh-TW': '原料'},
@@ -3251,6 +3326,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '随应用一起发下来的那些，改不了。你自己加的那些——可以改，也可以删，本小姐不拦。',
       Voice.heiressJa: 'アプリに同梱のものは変更できませんの。ご自分で足したものは、編集も削除もご自由に。止めはしませんわ。',
+      Voice.redi: '跟着应用来的那些，动不了。你自己加的，能改，也能删。',
       Voice.minister: 'Those which ship with the application are not subject to change; additions may be edited and removed as desired.',
     },
   );
@@ -3267,6 +3343,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '你手上有瓶子的，和你自己写的。这一半是本小姐替你看着的。',
       Voice.heiressJa: '手持ちの瓶があるもの、そして自分で書いたもの。こちらはあたしが預かっている側よ。',
+      Voice.redi: '你手上有的',
       Voice.minister: 'What one holds a bottle of, and what one has written down. This half is kept.',
     },
     also: {'ja': '手持ちのもの', 'zh-HK': '你手上嘅', 'zh-TW': '你手上的'},
@@ -3284,6 +3361,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '库里剩下的。这些不是你的责任，想要的时候再来翻。',
       Voice.heiressJa: 'ライブラリの残り。これはあなたの責務ではないわ、要るときに覗きなさい。',
+      Voice.redi: '库里剩下的',
       Voice.minister: 'What remains in the library. Not one\'s charge -- consulted when it is wanted.',
     },
     also: {'ja': 'ライブラリのもの', 'zh-HK': '庫裏嘅', 'zh-TW': '庫裡的'},
@@ -3306,6 +3384,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这里还空着。记下一瓶酒，或者自己加一种原料。本小姐不催你。',
       Voice.heiressJa: 'ここはまだ空いておりますわ。瓶を一本記録するか、ご自分で材料をお足しなさいな。',
+      Voice.redi: '这里还空着。记一瓶酒，或者自己加一样原料。',
       Voice.minister: 'Nothing has yet been recorded here. A bottle may be entered, or an ingredient of one kind added.',
     },
   );
@@ -3322,6 +3401,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '库里没有别的了。目录上的，本小姐都替你收齐了。',
       Voice.heiressJa: 'ライブラリにはもう残りはありませんわ。カタログのものは、わたくしが全部ご用意しましたの。',
+      Voice.redi: '库里没别的了。目录上的，你都有了。',
       Voice.minister: 'Nothing further remains in the library; all that the catalogue lists is already held.',
     },
   );
@@ -3344,6 +3424,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '核心。四个以上的配方都要它——这几样缺了，吧台就停了，本小姐可没吓你。',
       Voice.heiressJa: '主力。4つ以上のレシピが求めておりますもの。これが欠ければバーが止まりますわ。',
+      Voice.redi: '主力。四个以上的配方都要它。缺了就做不出来。',
       Voice.minister: 'Core: four or more recipes call for it. Without these the bar stops.',
     },
     also: {
@@ -3359,6 +3440,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '偶尔。两三个配方的事——备着不亏，缺了也只是少几杯。',
       Voice.heiressJa: '時々。2、3のレシピのことですわ。備えておいて損はございませんけれど、無ければ数杯が作れないだけですの。',
+      Voice.redi: '偶尔。两三个配方用得着。备着不亏。',
       Voice.minister: 'Occasional: two or three recipes. Worth keeping, and their absence costs a few drinks.',
     },
     also: {
@@ -3374,6 +3456,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '少见。只有一个配方指名要它——那杯酒你想喝的时候，它才重要。',
       Voice.heiressJa: 'まれ。たった1つのレシピだけが名指しするものですわ。その一杯を飲みたいときに、初めて要りますの。',
+      Voice.redi: '少见。只有一个配方点它的名。',
       Voice.minister: 'Rare: exactly one recipe names it. It matters on the day one wants that drink.',
     },
     also: {
@@ -3390,6 +3473,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '死库存。任何配方都不用它——这不是你的责任，是库自己带来的。',
       Voice.heiressJa: '死に筋。どのレシピも使いませんの。これはあなたの責務ではございません、ライブラリが抱えてきたものですわ。',
+      Voice.redi: '死库存。没有配方用它。',
       Voice.minister: 'Dead stock: no recipe names it. The library carried it here; it is no charge upon the reader.',
     },
     also: {
@@ -3429,6 +3513,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '该补了。这几瓶快见底，或者照这个喝法撑不了几天。',
       Voice.heiressJa: 'もう補充の頃よ。底が見えているか、この調子では数日もたないか。',
+      Voice.redi: '该补了。快见底了，或者照这个喝法撑不了几天。',
       Voice.minister: 'Running low: these are nearly out, or will not last at the present rate.',
     },
     also: {'ja': '補充どき', 'zh-HK': '該補了', 'zh-TW': '該補了'},
@@ -3487,6 +3572,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '标准本小姐定好了：剩下不到 {percent}%、不足 {ml} 毫升、或者 {days} 天内要见底。',
       Voice.heiressJa: '基準はわたくしが決めましたの。{percent}% を切ったら、{ml} ml を切ったら、{days} 日以内なら、ですわ。',
+      Voice.redi: '标准是这样：剩下不到 {percent}%，或者不到 {ml} 毫升，或者撑不过 {days} 天。',
       Voice.minister: 'The thresholds in force are these: under {percent}% of a bottle, under {ml} ml, or within {days} days.',
     },
   );
@@ -3556,6 +3642,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这一页的读数里，含你附加的 {packages} 个包——{events} 条更早的记录。不想要，去设置里摘掉，本小姐不数第二遍。',
       Voice.heiressJa: 'この頁の数字には、接続なさった {packages} 件が含まれていますの——古い記録が {events} 件。お要りにならなければ、設定で外してちょうだい。',
+      Voice.redi: '这一页的数里，有你挂上的 {packages} 个包，{events} 条更早的记录。不想要就在设置里摘掉。',
       Voice.minister: 'The figures on this page are drawn from {packages} attached packages besides the log, covering a further {events} earlier events.'
           'which is {events} earlier events. They may be detached in the settings.',
     },
@@ -3584,6 +3671,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '对方手里还有 {count} 段，这台没有——它们住在对方自己的文件里，这次没跟过来。我照实说。',
       Voice.heiressJa: '相手はさらに {count} の区切りを持っていますの、この機械にはありませんわ。あちらのファイルの中にありましてよ、今回は付いてこなかっただけ。',
+      Voice.redi: '她那边还有 {count} 段没过来。那些在她自己的文件里。',
       Voice.minister: 'The other party holds {count} further segments not on this machine. They live in its own files and were not carried across.'
           'own files and did not accompany this synchronisation.',
     },
@@ -3606,6 +3694,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '你自己的原料。叫什么、算哪一类，写吧。',
       Voice.heiressJa: 'あなた自身の材料。名前と分類を書きなさい。',
+      Voice.redi: '自己的一种原料。叫什么、算哪一类，你写。',
       Voice.minister: 'An ingredient of one\'s own. Its name and its kind are one\'s to state.',
     },
     also: {'ja': 'あなた自身の材料', 'zh-HK': '自己嘅一種原料', 'zh-TW': '自己的一種原料'},
@@ -3638,6 +3727,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: 'spirit、liqueur、syrup、tea……库里有的，照抄一个。没有的，哼，自己写。',
       Voice.heiressJa: 'spirit、liqueur、syrup、tea……ライブラリにあるものは写して、ないものはご自分でお書きなさいな。',
+      Voice.redi: 'spirit、liqueur、syrup、tea……库里有的照抄。没有的，自己写。',
       Voice.minister: 'The kinds are spirit, liqueur, syrup and tea; kinds absent from the library may be stated by the reader.',
     },
   );
@@ -3660,6 +3750,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '用逗号分开。收据上写的是别的名字时，就有用了——本小姐知道。',
       Voice.heiressJa: 'カンマで区切りますの。レシートが別の名前で書いている時には、役に立ちますわ。',
+      Voice.redi: '用逗号分开。收据上写的是别的名字，就用得上。',
       Voice.minister: 'Separated by commas, which is of use when a receipt records the item under another name.',
     },
   );
@@ -3697,6 +3788,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '用它的配方和酒瓶都会留着。只是名字认不出来了，本小姐不骗你。',
       Voice.heiressJa: 'それを使うレシピや瓶は残りますの。ただ、名前が引けなくなるだけですわ。',
+      Voice.redi: '用它的配方和瓶子都留着。只是名字认不出了。',
       Voice.minister: 'Recipes and bottles naming it will remain. It is only that the name will cease to resolve.',
     },
   );
@@ -3714,6 +3806,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '你自己的文件夹。叫什么、什么颜色，你说了算。',
       Voice.heiressJa: 'あなた自身のフォルダ。名前も色もあなたが決めるの。',
+      Voice.redi: '自己的一个文件夹。叫什么、什么颜色，你定。',
       Voice.minister: 'A folder of one\'s own. Its name and its colour are one\'s to decide.',
     },
     also: {'ja': 'あなた自身のフォルダ', 'zh-HK': '自己嘅一個文件夾', 'zh-TW': '自己的一個資料夾'},
@@ -3747,6 +3840,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '里头是谁的酒、什么时候收的，随便写。本小姐只是问问。',
       Voice.heiressJa: '誰のお酒か、いつ手に入れたか、ご自由にお書きなさいな。……わたくしは少し伺っただけですわ。',
+      Voice.redi: '里头是谁的酒、什么时候收的，随便写。',
       Voice.minister: 'Whose drinks these are, and when they arrived, may be noted at choice.',
     },
   );
@@ -3770,6 +3864,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '颜色写 #RRGGBB。不填，本小姐就给你用界面的金色。',
       Voice.heiressJa: '#RRGGBB でお書きなさいな。空けておけば画面の金色を使いますわ。',
+      Voice.redi: '#RRGGBB。不填，就用界面的金色。',
       Voice.minister: 'A colour is written #RRGGBB; left empty, the interface gold is used.',
     },
   );
@@ -3806,6 +3901,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '颜色要写成 #RRGGBB 的样子，比如 #8A5A32。写错了，本小姐可不认。',
       Voice.heiressJa: '色は #RRGGBB の形でお書きなさいな、たとえば #8A5A32 ですわ。間違えたら、わたくし知りませんことよ。',
+      Voice.redi: '颜色要写成 #RRGGBB 这样，比如 #8A5A32。',
       Voice.minister: 'A colour is expressed in the form #RRGGBB, for instance #8A5A32.',
     },
   );
@@ -3831,6 +3927,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '里头的配方会留下。只是不再属于哪个文件夹了。',
       Voice.heiressJa: '中のレシピは残りますわ。どのフォルダにも属さなくなるだけですの。',
+      Voice.redi: '里头的配方留着。只是以后不属于哪个文件夹了。',
       Voice.minister: 'The recipes within it will remain. They will merely belong to no folder thereafter.',
     },
   );
@@ -3886,6 +3983,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '收进哪个？新开一个也行。',
       Voice.heiressJa: 'どれに入れる？新しく作ってもいいわ。',
+      Voice.redi: '收进哪个。新开一个也行。',
       Voice.minister: 'Into which, or into a new one.',
     },
     also: {'ja': 'どのコレクションへ', 'zh-HK': '收進邊個合集', 'zh-TW': '收進哪個合集'},
@@ -3935,6 +4033,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '你自己的集合。里头放什么，你说了算。',
       Voice.heiressJa: 'あなた自身のコレクション。中身はあなたが決めるの。',
+      Voice.redi: '自己的一个集合。里头放什么，你说了算。',
       Voice.minister: 'A collection of one\'s own. Its contents are one\'s to decide.',
     },
     also: {'ja': 'あなた自身のコレクション', 'zh-HK': '自己嘅一個集合', 'zh-TW': '自己的一個集合'},
@@ -3992,6 +4091,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '那样它就装进自己里面了——再也绕不出来。把那一项去掉，本小姐替你说了。',
       Voice.heiressJa: 'それだと自分自身の中に入ってしまいましてよ。二度と外に出られません。その項目をお外しなさいな。',
+      Voice.redi: '这样它就把自己装进去了，绕不出来。把那一项去掉。',
       Voice.minister: 'That would place it within itself, from which it could not be recovered. That item should be removed.',
     },
   );
@@ -4018,6 +4118,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '你自己的配方。写吧，本小姐不催你。',
       Voice.heiressJa: 'あなた自身のレシピ。書きなさい、急かさないわ。',
+      Voice.redi: '自己的一条配方。写吧。',
       Voice.minister: 'A recipe of one\'s own. Take the time it needs.',
     },
     also: {'ja': 'あなた自身のレシピ', 'zh-HK': '自己的一條配方', 'zh-TW': '自己的一條配方'},
@@ -4052,6 +4153,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '随便写——搅、摇、直调都行。写别的，本小姐也不拦。',
       Voice.heiressJa: 'ご自由に——ステア、シェイク、ビルド、どれでも。それ以外でも構いませんことよ。',
+      Voice.redi: '随便写。搅、摇、直调都行，写别的也行。',
       Voice.minister: 'It may be written as desired: stirred, shaken, built, or in other words.',
     },
   );
@@ -4126,6 +4228,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '配方库是随应用一起奉上的。这里若是空的，说明这一份装得不全——重装一次就好，不必自己动手去补。',
       Voice.heiressJa: 'レシピ集はアプリに最初から付いておりますの。ここが空なら、このインストールが不完全なだけ。入れ直せば済みますわ、自分で埋め合わせる必要はございませんの。',
+      Voice.redi: '配方库是跟着应用一起来的。这里要是空的，就是这份装得不全。重装一次就好。',
       Voice.minister: 'The recipe library accompanies the application. Should this remain empty, the installation is incomplete, and a reinstallation suffices.'
           'incomplete rather than the library absent; installing once more is the whole of the remedy.',
     },
@@ -4208,6 +4311,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '再添一格吧。东西多了，一格是放不下的。',
       Voice.heiressJa: 'もう一段足しなさい。物が増えれば、一段では収まらないわ。',
+      Voice.redi: '再加一格。一格放不下。',
       Voice.minister: 'Add another. One shelf does not hold what has accumulated.',
     },
     also: {'ja': '棚を足す', 'zh-HK': '加一個架子', 'zh-TW': '加一個架子'},
@@ -4237,6 +4341,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '把名字收回来也可以 —— 架子还在，瓶子也还在。',
       Voice.heiressJa: '名前を外してもいい。棚は残るし、瓶もそのままよ。',
+      Voice.redi: '把名字收回去也行。架子还在，瓶子也在。',
       Voice.minister: 'The name may be withdrawn. The shelf remains, and so does everything on it.',
     },
     also: {'ja': '名前を外す', 'zh-HK': '取消呢個名', 'zh-TW': '取消這個名字'},
@@ -4255,6 +4360,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '架子上的瓶子一个都不会动。少掉的只是个名字，瓶子还在。',
       Voice.heiressJa: '棚の瓶は一本も動きませんわ。消えるのは名前だけ——先に申し上げておきますの。',
+      Voice.redi: '架子上的瓶子一个都不动。少的只是名字。',
       Voice.minister: 'The bottles upon it will not be moved. What is lost is the name alone.',
     },
   );
@@ -4272,6 +4378,7 @@ abstract final class Copy {
       Voice.heiress: '把瓶子拖到架子上，位置会记进日志——位置也是账目的一部分，本小姐记着。',
       Voice.heiressJa: '瓶を棚へドラッグなさいな、位置は記録に残りますの——位置もまた帳簿のうちですわ。',
     
+      Voice.redi: '把瓶子拖到架子上。位置会记下来。',
       Voice.minister: 'Drag the bottle to the shelf; the position is entered in the record.',},
   );
   static const barShelfEmpty = CopyLine.withLanguages(
@@ -4280,6 +4387,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '空着呢。摆什么随你。……反正我也没打算看。',
         Voice.heiressJa: 'この段は空いておりますの。何を置くかはご自由に。……わたくし、見てもおりませんことよ。',
+        Voice.redi: '这一格还空着。摆什么都行。',
         Voice.minister:
             'The shelf in question is at present unoccupied; the selection is a matter for you.',
       },);
@@ -4292,6 +4400,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '东西在。……在哪儿，你还没说。哼，还要我问吗。',
         Voice.heiressJa: '物はございますの。……どれがどこか、まだ伺っておりませんもの。',
+        Voice.redi: '东西在。位置还没记。',
         Voice.minister:
             'Stock is held, although no position has been recorded for it.',
       },);
@@ -4304,6 +4413,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '位置我留着。……瓶子空了。下一瓶来的时候它还在这儿。哼，可不是替你留的。',
         Voice.heiressJa: '場所は残してございますの。……瓶は空きましたわね。次のが来たら、そこにお戻しします。あなたのためではありませんことよ。',
+        Voice.redi: '位置留着。瓶子空了。下一瓶来，还放这儿。',
         Voice.minister:
             'A position has been retained for a bottle which is no longer there.',
       },);
@@ -4340,6 +4450,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '挑一个。……缺什么，我算给你。随便你挑哪个。',
         Voice.heiressJa: 'まだお決めになっておりませんの？……お決めになったら、足りないものを数えて差し上げますわ。',
+        Voice.redi: '还没有想做的配方。',
         Voice.minister:
             'No recipe has as yet been selected for the plan.',
       },);
@@ -4349,6 +4460,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '清单上的东西，本小姐早就备齐了。……才不是听你吩咐才备的。',
         Voice.heiressJa: 'リストのものなら、もう全部そろえてございますわ。……ご指示などなくても、ですわ。',
+        Voice.redi: '清单上的，架上都有了。',
         Voice.minister:
             'The requirements of the plan are, so far as can be established, already met.',
       },);
@@ -4370,6 +4482,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '照你上次付的价算，这一批大概要',
         Voice.heiressJa: '前回お払いになった値段で数えれば、この分はおよそ',
+        Voice.redi: '照你上次付的价，这些大约要',
         Voice.minister: 'At the prices last paid, the requirement is of the order of',
       },);
 
@@ -4386,6 +4499,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '有几样你还没告诉过我价钱，所以这数目不全——本小姐不瞎猜。',
         Voice.heiressJa: 'いくつか値段を伺っておりませんものがありますから、これで全部ではございませんの。',
+        Voice.redi: '有配料没记过价。所以这不是全部。',
         Voice.minister: 'Certain ingredients have no recorded figure, and the sum is consequently incomplete.',
       },);
 
@@ -4400,6 +4514,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '两种钱混在一块儿，合起来就是个没意义的数——本小姐不给你算。等它们是一种货币了再说。',
         Voice.heiressJa: '通貨が混ざっておりますの。足したところで意味のない数字になりますから、合計は出しませんわ。',
+        Voice.redi: '价不止一种钱。合起来没意思，我不算。',
         Voice.minister: 'The figures are denominated in more than one currency, and no total is therefore offered.',
       },);
 
@@ -4413,6 +4528,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '桌上空成这样，统计什么。……别以为我想数。',
         Voice.heiressJa: '集計？……何も並んでおりませんわ。空気を数えろと仰るのですの？',
+        Voice.redi: '还没有能数的。',
         Voice.minister:
             'There is at present no material on which a figure could be based.',
       },);
@@ -4452,6 +4568,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '花掉的部分。',
         Voice.heiressJa: '使った分よ。',
+        Voice.redi: '花出去的',
         Voice.minister: 'Expenditure, as recorded.',
       },);
 
@@ -4461,6 +4578,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '进的和出的抵完还剩多少。',
         Voice.heiressJa: '入って出て、残った分ね。',
+        Voice.redi: '进来减去出去，剩的',
         Voice.minister: 'The difference between what came in and what went out.',
       },);
 
@@ -4481,6 +4599,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '卖了多少？这个本小姐记不了——账本里根本没有「卖出」这一笔，只有你买了什么。',
         Voice.heiressJa: 'いくら売れたか？それは記録できませんの。帳面には「売った」など一行もございませんのよ。',
+        Voice.redi: '卖了多少，记不了。账本里没有「卖出」这一笔。所以上面只有支出。',
         Voice.minister: 'I am unable to account for receipts. No entry in the record states that anything was sold, so only the spending can be shown.'
             'sold; only that something was bought.',
       },);
@@ -4494,6 +4613,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '这段时间你什么都没买呢——花出去的，本小姐这里一笔都没有。',
         Voice.heiressJa: 'この期間は何もお買いになっておりませんわね——出ていったお金は、一筆もございませんの。',
+        Voice.redi: '这段时间，一分钱都没花。',
         Voice.minister: 'No expenditure has been recorded in this period.',
       },);
 
@@ -4511,6 +4631,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '一开始抽屉里有多少？',
         Voice.heiressJa: '最初に引き出しにいくら入っていたの？',
+        Voice.redi: '一开始抽屉里有多少',
         Voice.minister: 'The sum with which the bar began.',
       },);
 
@@ -4520,6 +4641,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '你刚数出来的是多少？',
         Voice.heiressJa: 'いま数えた分はいくら？',
+        Voice.redi: '你刚数出来的',
         Voice.minister: 'The amount you have just counted.',
       },);
 
@@ -4540,6 +4662,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '分毫不差呢。',
         Voice.heiressJa: 'ぴったり一致よ。',
+        Voice.redi: '分毫不差。',
         Voice.minister: 'The count and the record are in agreement.',
       },);
 
@@ -4559,6 +4682,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '抽屉里比账上多，那就是有一笔卖出你忘了记；少了，就是有一笔买进你忘了写。本小姐只是把差数翻成话。',
         Voice.heiressJa: '引き出しが帳簿より多ければ、売ったのに書き忘れたのですわ。少なければ、買ったのに書き忘れたのですの。わたくしは差を言葉にしただけですのよ。',
+        Voice.redi: '抽屉里比账上多，多半是有一笔卖出没记。少了，是有一笔买进没写。',
         Voice.minister: 'A sum greater than the record implies is, as a rule, a sale that went unentered; a sum smaller is a purchase left unwritten.'
             'less than it implies is a purchase that did.',
       },);
@@ -4585,6 +4709,7 @@ abstract final class Copy {
       Voice.heiress: '这里调的是程序本身——酒窖里发生过什么，在「记录」那一栏。一个是设置，一个是账目，别混。',
       Voice.heiressJa: 'ここで調整するのはアプリそのものですわ——酒蔵で起きたことは「記録」のタブにございます。片方は設定、片方は記録、混ぜないことですの。',
     
+      Voice.redi: '这里调的是程序。酒窖里的事，在「记录」那一栏。',
       Voice.minister: 'These are matters of fact concerning the program. What has befallen the bottles is to be found under the journal.',},
   );
 
@@ -4605,6 +4730,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '名字不是事实，数量才是观察——改数量，记的是本小姐又数了一遍，不是把数字擦掉重写。',
       Voice.heiressJa: '名前は事実ではございません、数こそが観察ですの——数を直すのは、わたくしがもう一度数えたという記録。数字を消して書き直すのとは違いますわ。',
+      Voice.redi: '名字是说法，数量是数出来的。改数量，是又数了一遍，不是把数擦掉重写。',
       Voice.minister: 'A name is an assertion; a quantity is an observation. Correcting the quantity records a fresh count rather than an erasure.'
           'that somebody counted again -- it does not erase the number and write another in its '
           'place.',
@@ -4647,6 +4773,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '一整行记错了？可以撤回——不过已经倒过或喝过的那些不行。那种情况，请用「倒掉」，本小姐不替你改账。',
       Voice.heiressJa: '一行まるごと間違えましたの？取り消してよろしくてよ——でも、もう注いだり飲んだりした分は駄目ですわ。それは「捨てる」をお使いなさいな。',
+      Voice.redi: '一整行记错了，可以撤回。倒过、喝过的就不行。那种用「倒掉」。',
       Voice.minister: 'A line entered in error may be retracted. Where the bottle has since been poured from or drunk, it may not, and discarding is the course.'
           'or drunk, retraction is not available, and the discarding entry is the correct one.',
     },
@@ -4662,6 +4789,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这一瓶已经倒过、也喝过了——撤回可不行。剩下的那些，请用「倒掉」记下来，本小姐不是为难你，是账目不能乱。',
       Voice.heiressJa: 'この瓶はもう注いだし飲んでおりますの——取り消しはできませんわ。残りは「捨てる」でお記録なさいな。意地悪を申しているのではなく、帳尻は合わせたいだけですの。',
+      Voice.redi: '这瓶倒过也喝过了。撤不了。剩下的用「倒掉」记。',
       Voice.minister: 'A line already poured from or drunk cannot be retracted; the remainder is to be recorded by discarding it.'
           'what happened is not the record of what we would have preferred. For what remains, '
           'the discarding entry is the appropriate instrument.',
@@ -4673,6 +4801,7 @@ abstract final class Copy {
       voices: {
         Voice.heiress: '……没写进去。重来。……才、才不是在盯着你。',
         Voice.heiressJa: '……書き込めませんでしたの。もう一度。……べ、別に見てなどおりませんわ。',
+        Voice.redi: '没记上。再试一次。',
         Voice.minister:
             'The entry was not, on this occasion, recorded. A further attempt would be advisable.',
       },);
@@ -4698,6 +4827,7 @@ abstract final class Copy {
       Voice.heiress: '一个你真正拥有的酒窖——三端、离线、没有账号，也没有服务器。别人的东西随时能收回去，本小姐这个不会。',
       Voice.heiressJa: '本当にあなたのものになる酒蔵ですわ——三つの環境、オフライン、アカウントもサーバーもございません。人のものはいつでも取り上げられますけど、これは違いますわ。',
     
+      Voice.redi: '一个真归你的酒窖。三端、离线、不要账号，也没有服务器。',
       Voice.minister: 'A cellar of your own: three platforms, offline, with no account and no server.',},
   );
 
@@ -4793,6 +4923,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '这台设备上，没有能打开浏览器的程序。本小姐也没辙。地址是：',
       Voice.heiressJa: 'この端末にはブラウザを開けるものがありませんの。わたくしにもどうにもなりませんわ。宛先はこちら：',
+      Voice.redi: '这台没有能开浏览器的程序。地址是：',
       Voice.minister: 'This device has nothing capable of opening a browser. The address is:',
     },
   );
@@ -4811,6 +4942,7 @@ abstract final class Copy {
       Voice.heiress: '这台设备上没有能打开浏览器的程序。哼，本小姐也没辙——地址是：',
       Voice.heiressJa: 'この端末にはブラウザを開けるものがないの。ふん、あたしにもどうにもならないわ——宛先はこちら：',
     
+      Voice.redi: '这台没有能开浏览器的程序。地址是：',
       Voice.minister:
           'This device has nothing capable of opening a browser. The address is:',},
   );
@@ -4840,6 +4972,7 @@ abstract final class Copy {
     voices: {
       Voice.heiress: '一个名字，三种写法：中文是「空庭」，英文是 Hollow Court，日文是「虚ろな庭」——本小姐的名字，念法可不止一种。',
       Voice.heiressJa: '一つの名前、三つの書き方ですわ——中国語では「空庭」、英語では Hollow Court、日本語では「虚ろな庭」。……わたくしの名前は一つきりではありませんのよ。',
+      Voice.redi: '一个名字，三种写法。中文「空庭」，英文 Hollow Court，日文「虚ろな庭」。',
       Voice.minister: 'One name, three scripts: 空庭 in Chinese, Hollow Court in English, 虚ろな庭 in Japanese.'
           'is a matter of which the reader reads, and no rendering takes precedence over '
           'another.',
@@ -4854,6 +4987,7 @@ abstract final class Copy {
     Translated.authored('The mark is drawn in this repository; no typeface is borrowed for it'),
     voices: {
       Voice.heiress: '图标是本小姐自己画的，才没借谁的字体呢。',
+      Voice.redi: '图标是自己画的。没借谁的字体。',
       Voice.minister: 'The mark is drawn in this repository; no typeface is borrowed for it.',
       Voice.heiressJa: 'アイコンはわたくしが自分で描きましたの。誰かのフォントなど借りておりませんわよ。',
     },
@@ -5031,6 +5165,7 @@ https://piapro.jp/license/pcl/summary
       Voice.heiress: '这里放的是这个构建自己的状态：日志、外部连接、诊断。改完东西再回来开这一页——不看就改，回头别来问本小姐。',
       Voice.heiressJa: 'ここにあるのはこのビルド自身の状態ですわ：ログ、接続点、診断。何か変えたら、またここをお開きなさいな。見ずに変えて、あとでわたくしに文句を仰るのは無しですわよ。',
     
+      Voice.redi: '这里放这个构建自己的状态：日志、外部连接、诊断。改了东西，再来开这一页。',
       Voice.minister: 'Matters of fact about this build: the log, the outside connections, the diagnostics. Look here after changing something.',},
   );
 
@@ -5070,6 +5205,7 @@ https://piapro.jp/license/pcl/summary
     ),
     voices: {
       Voice.heiress: '默认都关着。这里只列本构建真能用的那几个——做不到的事，本小姐不替你摆出来。',
+      Voice.redi: '默认都关着。这里只列这台真用得上的。',
       Voice.minister: 'They are disabled by default; and only those this build can actually operate are listed.',
       Voice.heiressJa: '既定では全部オフですわ。ここには、このビルドで本当に使えるものしか並べておりませんの。',
     },
@@ -5094,6 +5230,7 @@ https://piapro.jp/license/pcl/summary
     voices: {
       Voice.heiress: '更早的那些，本小姐替你收在文件里了——要看就挑一份。',
       Voice.heiressJa: 'もっと前のものは、ファイルにしまってあるわ——見たいなら選びなさい。',
+      Voice.redi: '更早的那些，收在文件里。',
       Voice.minister: 'The earlier years are kept in files. One selects which to consult.',
     },
     also: {'ja': 'アーカイブ', 'zh-HK': '歸檔', 'zh-TW': '歸檔'},
@@ -5136,6 +5273,7 @@ https://piapro.jp/license/pcl/summary
     voices: {
       Voice.heiress: '还没有早过五年的记录。暂时没什么可收的，本小姐白跑一趟。',
       Voice.heiressJa: 'まだ五年より前の記録がありませんの。今は移すものがありませんわ。',
+      Voice.redi: '还没有早过五年的记录。现在没东西可收。',
       Voice.minister: 'Nothing is yet older than five years, and there is consequently nothing to move.',
     },
   );
@@ -5158,6 +5296,7 @@ https://piapro.jp/license/pcl/summary
     voices: {
       Voice.heiress: '要看哪几年的，自己挑。不挑就只有最近这些。',
       Voice.heiressJa: 'どの年を見るか、自分で選びなさい。選ばなければ最近の分だけよ。',
+      Voice.redi: '读哪几年，你挑。不挑就只有最近的。',
       Voice.minister: 'One chooses which years to consult. Unchosen, only the recent ones are read.',
     },
     also: {'ja': 'どれを読むか', 'zh-HK': '讀邊幾份', 'zh-TW': '讀哪幾份'},
@@ -5206,6 +5345,7 @@ https://piapro.jp/license/pcl/summary
     voices: {
       Voice.heiress: '挂上 {packages} 份了，里头 {events} 条旧记录。……本小姐一份份数过的。',
       Voice.heiressJa: '{packages} 件を接続しましたの。古い記録は {events} 件。数えたのはわたくしですわ。',
+      Voice.redi: '挂上 {packages} 份了。里头 {events} 条旧记录。',
       Voice.minister: 'There are {packages} packages attached, holding {events} events of an earlier date.',
     },
   );
@@ -5253,6 +5393,7 @@ https://piapro.jp/license/pcl/summary
       voices: {
         Voice.heiress: '本、本小姐才不是担心你才逐条看的。……只是刚好顺手而已。',
         Voice.heiressJa: '一、一本ずつ見てございますの。……おかしなところなど一箇所も。礼は結構ですわ。',
+        Voice.redi: '逐条看过了。没有不对的地方。',
         Voice.minister:
             'The log has been examined in full and no irregularity has been identified.',
       },);
@@ -5263,6 +5404,7 @@ https://piapro.jp/license/pcl/summary
       voices: {
         Voice.heiress: '有几处不对。都列在下面了。……又不是特意替你找的。',
         Voice.heiressJa: 'おかしなところがございますの。下に全部書きました。……わたくしが探したのではございませんことよ。',
+        Voice.redi: '有几处不对。都列在下面了。',
         Voice.minister:
             'Certain irregularities have been identified and are set out below.',
       },);
@@ -5290,6 +5432,7 @@ https://piapro.jp/license/pcl/summary
       voices: {
         Voice.heiress: '查什么。你一个字都没记过。……哼，本小姐白跑一趟。',
         Voice.heiressJa: '調べろと？……まだ何も記録しておりませんもの。空振りですわ。',
+        Voice.redi: '还没有日志。没得查。',
         Voice.minister:
             'There is at present no record for which an examination could be undertaken.',
       },);
@@ -5324,6 +5467,7 @@ https://piapro.jp/license/pcl/summary
       Voice.heiress: '主语言决定界面与库的文字默认用哪一种——它同时是找不到译文时的回退目标。选它，就是在选那个兜底的。',
       Voice.heiressJa: '主言語は、画面とライブラリの文字を既定でどの言語で出すかを決めますの——そして訳が無いときの代替先でもありますわ。つまり、それを選ぶとは受け皿を選ぶことですの。',
     
+      Voice.redi: '主语言定界面和库的文字用哪种。也是找不到译文时退到的那一层。',
       Voice.minister: 'The primary language determines the language in which text is shown by default, and it is to this that a missing translation falls back.',},
   
   );
@@ -5343,6 +5487,7 @@ https://piapro.jp/license/pcl/summary
       Voice.heiress: '副语言只在开启双字幕时出现——两边选了同一种时，让位的是它。它本来就是备用的那个。',
       Voice.heiressJa: '副言語は二言語併記のときだけ現れますの——両側が同じ言語なら、譲るのはこちらですわ。もともと控えの立場ですのよ。',
     
+      Voice.redi: '副语言只在开了双字幕时出现。两边一样时，让的是它。',
       Voice.minister: 'The secondary line appears only where dual copy is in use, and it is the one that gives way when both sides are the same language.',},
   
   );
@@ -5362,6 +5507,7 @@ https://piapro.jp/license/pcl/summary
       Voice.heiress: '开了以后，每个标签显示两行——你的语言与副语言。代价是这个：每屏更密，长句会换行。划算不划算，你自己掂量。',
       Voice.heiressJa: 'オンにすると各ラベルが二行になりますの——自分の言語と副言語。代わりに画面は密になりましてよ、長い文は折り返しますわ。割に合うかどうか、ご自分でお決めなさいな。',
     
+      Voice.redi: '开了以后，每个标签两行：你的语言和副语言。代价是屏幕更挤，长句会折行。',
       Voice.minister: 'Every label then shows two lines -- your language and the secondary one. The cost is a denser screen and sentences that wrap.',},
   
   );
@@ -5375,6 +5521,7 @@ https://piapro.jp/license/pcl/summary
       Voice.heiress: '两边选了同一种语言时，让位的是副语言——本来就轮不到它站在前面。',
       Voice.heiressJa: '両側で同じ言語をお選びなら、譲るのは副言語ですわ——もともと譲る側ですの。',
     
+      Voice.redi: '两边一样时，让的是副语言。',
       Voice.minister: 'Where both sides select the same language, it is the secondary that moves aside.',},
   );
   static const settingsUnits = CopyLine.withLanguages(
@@ -5410,6 +5557,7 @@ https://piapro.jp/license/pcl/summary
       voices: {
         Voice.heiress: '一滴都没倒出去。……杯子本小姐擦过了，又不是替你擦的。',
         Voice.heiressJa: '一滴も注いでおりませんの。……グラスはわたくしが拭きましたのよ。あなたのためではありませんわ。',
+        Voice.redi: '还没有倒出去的记录。',
         Voice.minister:
             'No measure has been dispensed, and the record consequently shows nothing.',
       },);
